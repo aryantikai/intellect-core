@@ -735,7 +735,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp
     "pk.parse.n":"Core Parse","pk.parse.d":"Documentextractie",
     "pk.insight.n":"Core Insight","pk.insight.d":"Vraag uw data",
     "pk.bonnen.n":"Core Bonnen","pk.bonnen.d":"Bonnen naar grootboek",
-    "pk.auto.n":"Data-automatisering","pk.auto.d":"Maatwerk-workflow",
+    "pk.auto.n":"Procesoptimalisatie","pk.auto.d":"Workflow &amp; automatisering",
     "pk.ai.n":"AI-systeem","pk.ai.d":"Maatwerk AI-bouw",
     "pk.plat.n":"Platform / SaaS","pk.plat.d":"Webapp-bouw",
 
@@ -809,7 +809,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp
     "sv6.b.h":"Directie-rapporten","sv6.b.p":"Korte, eerlijke rapporten voor de persoon die de cheques tekent: wat gaat omhoog, wat omlaag, en wat wij eraan doen.",
 
     "ins.label":"Inzichten","ins.h2":"Zie het werken.",
-    "ins.deck":"Live demo's op echte data. Geen inloggen, geen verkoopgesprek. Past er één bij wat u nodig heeft, dan plant u een gesprek.",
+    "ins.deck":"Live demo&rsquo;s die u zelf kunt proberen, op illustratieve data. Geen inloggen, geen verkoopgesprek. Past er één bij wat u nodig heeft, dan plant u een gesprek.",
     "ins.t1.tag":"Documentextractie","ins.t1.h":"Core Parse",
     "ins.t1.p":"Upload een pdf, scan of e-mail. Zie het eruitkomen als schone, gestructureerde data.",
     "ins.t1.cta":"Probeer de live demo →",
@@ -878,9 +878,18 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp
     "ab.s3":"Gedocumenteerd en overgedragen. Uw data, uw code.",
 
     "rd.cta2b":"Of bekijk de diensten",
+    "rd.h3b":"Dit op uw eigen data laten bouwen?",
+    "rd.pb":"Plan een gratis gesprek. Wij zeggen eerlijk of het past bij wat u nodig heeft.",
+
+    /* about &amp; insights — quiet layout */
+    "ab.cta1":"Plan een gesprek","ab.cta2":"Bekijk onze diensten",
+    "ab.cap":"Intellect Core · oplevering, gedocumenteerd",
+    "pr.deck":"Drie dingen waar wij ons in elk project aan houden, wat het werk ook blijkt te zijn.",
+    "pr.c1.tag":"Contact","pr.c2.tag":"Scope","pr.c3.tag":"Eigendom",
+    "ins.cta1":"Plan een gesprek","ins.cta2":"Bekijk onze diensten",
 
     "ab.label":"Over ons","ab.h2":"Een klein team dat dingen bouwt die blijven staan.",
-    "ab.p1":"Gevestigd in Paramaribo. U spreekt met de persoon die uw systeem bouwt, niet met een accountmanager.",
+    "ab.p1":"Gevestigd in Paramaribo, wereldwijd actief. U spreekt met de persoon die uw systeem bouwt, niet met een accountmanager.",
     "ab.p2":"","ab.p3":"",
     "ab.photo":"Foto",
     "ab.quote":"Eén eerlijke zin hier over waarom u dit bedrijf bent begonnen doet meer voor het vertrouwen dan al het andere op deze pagina bij elkaar.",
