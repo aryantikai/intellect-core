@@ -883,6 +883,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp
     "prj.b3.p":"Ruwe putlogs erin, afgeleide parameters (Vshale, porositeit, saturatie, net pay) eruit met een geschreven interpretatie, klaar voor beoordeling.",
 
     "mv.label":"Missie &amp; visie","mv.h2":"Waarom wij dit doen.",
+    "mv.p0":"Wij geloven dat mensen hun tijd horen te besteden aan werk dat écht waarde toevoegt, in plaats van aan repetitieve, inefficiënte taken. In de komende 5–10 jaar wordt AI een kernonderdeel van elke organisatie.",
     "mv.k1":"Missie","mv.p1":"Het handmatige back-office-werk overnemen dat bedrijven in Suriname traag houdt. Teams hun weken teruggeven.",
     "mv.k2":"Visie","mv.p2":"Een generatie Surinaamse bedrijven die draait op software die zij zelf bezitten, met dezelfde tools als elke moderne organisatie.",
 

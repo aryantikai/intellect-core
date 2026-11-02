@@ -713,6 +713,7 @@ a.way:hover b{color:var(--accent)}
 .q-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,4vw,72px);align-items:start}
 .q-intro h2{max-width:20ch;margin-bottom:0}
 .q-intro .q-intro-body p{font-size:1.08rem;color:var(--ink-2);max-width:52ch}
+#mv .q-intro-body p[data-i18n="mv.p0"]{font-size:1.18rem;color:var(--ink);margin-bottom:1.1rem}
 .q-jump{list-style:none;margin:clamp(24px,3vw,34px) 0 0;padding:0;border-top:1px solid var(--rule)}
 .q-jump li{border-bottom:1px solid var(--rule)}
 .q-jump a{
