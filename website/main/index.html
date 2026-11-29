@@ -84,422 +84,241 @@
 
 <main id="main">
 
-  <!-- ══ HERO ══ -->
+  <!-- ══ 1 · HERO ══ -->
   <section class="hero" id="top">
     <div class="container">
       <div class="hero-grid">
         <div>
           <h1 data-i18n="qh.h1">Working smarter starts with the <span class="mark">right system.</span></h1>
-          <p class="lead" data-i18n="qh.lead">Intellect Core develops smart digital solutions for the work your team still does by hand: process optimisation, custom software, and AI where it genuinely helps.</p>
+          <p class="lead" data-i18n="qh.lead">We build the system that runs the work your team still does by hand.</p>
           <div class="hero-cta">
             <a class="btn btn-primary" href="book-a-free-call.html" data-i18n="qh.cta1">Schedule a conversation</a>
             <a class="btn btn-ghost" href="services.html" data-i18n="qh.cta2">See our services</a>
           </div>
         </div>
 
-        <!-- The work, mapped. The live flow card sits over the sheet;
-             it carries the one authored moment on the page. -->
-        <div class="hero-stack">
-          <figure class="sheet">
-            <div class="sheet-img">
-              <span class="sheet-chip"><i></i><span data-i18n="qh.chip">Intake</span></span>
-              <img src="steps/step-02-map.jpg" width="1312" height="819" alt="A client team mapping their workflow step by step on a whiteboard" loading="eager" decoding="async" fetchpriority="high" />
-            </div>
-            <figcaption class="sheet-bar">
-              <span data-i18n="qh.cap">Intellect Core · how the work moves</span>
-              <b>01 / 04</b>
-            </figcaption>
-          </figure>
-
-          <div class="hero-card">
-            <div class="hero-card-h"><span data-i18n="qh.card">By hand → one system</span><b>LIVE</b></div>
-            <svg class="dgm" viewBox="0 0 300 92" role="img" aria-labelledby="flowTitle">
-              <title id="flowTitle" data-i18n="qh.figalt">Work arriving by hand from email, PDFs and spreadsheets, converging into one system that feeds the ledger and a dashboard</title>
-              <g class="box">
-                <rect x="1" y="2" width="62" height="20" rx="4"/>
-                <rect x="1" y="28" width="62" height="20" rx="4"/>
-                <rect x="1" y="54" width="62" height="20" rx="4"/>
-              </g>
-              <g class="lbl"><text x="9" y="16">EMAIL</text><text x="9" y="42">PDF</text><text x="9" y="68">SHEET</text></g>
-              <g class="wire flow-run">
-                <path d="M63 12 H84 Q94 12 94 22 V38"/>
-                <path d="M63 38 H94"/>
-                <path d="M63 64 H84 Q94 64 94 54 V46"/>
-              </g>
-              <rect class="fill" x="98" y="24" width="56" height="30" rx="7"/>
-              <rect class="hot" x="98" y="24" width="56" height="30" rx="7"/>
-              <g transform="translate(116 30) scale(.19)">
-                <path d="M50 50V23 M50 50 26 66 M50 50 74 66" stroke="var(--accent)" stroke-width="9" stroke-linecap="round" fill="none"/>
-                <circle cx="50" cy="23" r="10" fill="var(--accent)"/><circle cx="26" cy="66" r="10" fill="var(--accent)"/>
-                <circle cx="74" cy="66" r="10" fill="var(--accent)"/><circle cx="50" cy="50" r="14" fill="var(--accent)"/>
-              </g>
-              <path class="hot flow-run" d="M154 39 H176 Q186 39 186 29 V14 H206"/>
-              <path class="hot flow-run" d="M154 39 H176 Q186 39 186 49 V64 H206"/>
-              <g class="box"><rect x="206" y="4" width="92" height="20" rx="4"/><rect x="206" y="54" width="92" height="20" rx="4"/></g>
-              <g class="lbl"><text x="214" y="18">LEDGER</text><text x="214" y="68">DASHBOARD</text></g>
-            </svg>
-          </div>
-        </div>
+        <svg class="iso hero-iso" viewBox="0 0 540 400" role="img" aria-labelledby="heroT">
+          <title id="heroT" data-i18n="qh.figalt">Work arriving by hand from email, PDFs and spreadsheets, converging into one system that feeds the ledger and a dashboard</title>
+          <!-- ground plane -->
+          <polygon class="plane" points="20,268 270,143 520,268 270,393"/>
+          <g class="grid">
+            <path d="M82,237 332,362"/><path d="M145,205 395,330"/><path d="M208,174 458,299"/>
+            <path d="M458,237 208,362"/><path d="M395,205 145,330"/><path d="M332,174 82,299"/>
+          </g>
+          <!-- risers -->
+          <g class="riser"><path d="M120,170 V268"/><path d="M120,214 V268"/><path d="M120,258 V268"/><path d="M288,225 V268"/><path d="M430,180 V268"/><path d="M430,225 V268"/></g>
+          <!-- inputs -->
+          <g class="tile">
+            <polygon points="80,150 120,130 160,150 120,170"/>
+            <polygon points="80,194 120,174 160,194 120,214"/>
+            <polygon points="80,238 120,218 160,238 120,258"/>
+          </g>
+          <g class="iso-lbl"><text x="78" y="128">EMAIL</text><text x="78" y="172">PDF</text><text x="78" y="216">SHEET</text></g>
+          <!-- links in -->
+          <g class="link"><path d="M160,150 230,190"/><path d="M160,194 230,190"/><path d="M160,238 230,190"/></g>
+          <!-- the core -->
+          <polygon class="face-l core" points="230,190 288,219 288,255 230,226"/>
+          <polygon class="face-r core" points="288,219 346,190 346,226 288,255"/>
+          <polygon class="face-t core" points="230,190 288,161 346,190 288,219"/>
+          <g transform="translate(272 176) scale(.33)">
+            <path d="M50 50V23 M50 50 26 66 M50 50 74 66" stroke="var(--accent-ink)" stroke-width="10" stroke-linecap="round" fill="none"/>
+            <circle cx="50" cy="23" r="10" fill="var(--accent-ink)"/><circle cx="26" cy="66" r="10" fill="var(--accent-ink)"/>
+            <circle cx="74" cy="66" r="10" fill="var(--accent-ink)"/><circle cx="50" cy="50" r="14" fill="var(--accent-ink)"/>
+          </g>
+          <!-- links out -->
+          <g class="link hot flow-run"><path d="M346,190 390,160"/><path d="M346,190 390,205"/></g>
+          <!-- outputs -->
+          <g class="tile hot-tile">
+            <polygon points="390,160 430,140 470,160 430,180"/>
+            <polygon points="390,205 430,185 470,205 430,225"/>
+          </g>
+          <g class="iso-lbl hot-lbl"><text x="476" y="160">LEDGER</text><text x="476" y="205">DASHBOARD</text></g>
+        </svg>
       </div>
-    </div>
-  </section>
 
-  <!-- ══ TRUST BAR ══ -->
-  <div class="trustbar">
-    <div class="container">
-      <ul>
+      <ul class="badges">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-2.8 7.6-7 9-4.2-1.4-7-4.8-7-9V6z"/></svg><span data-i18n="qh.b1">Your data stays on your own systems</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="qh.b2">Price and timeline agreed up front</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="qh.b3">Documented and handed over to your team</span></li>
       </ul>
     </div>
-  </div>
-
-  <!-- ══ INTRO ══ -->
-  <section class="section" id="intro">
-    <div class="container">
-      <div class="plate-rule"><span class="mono" data-i18n="qi.label">AI services &amp; process optimisation</span></div>
-      <div class="split">
-        <h2 data-i18n="qi.h2">Solutions that work in your business, with or without AI.</h2>
-        <div class="split-body">
-          <p data-i18n="qi.p1">What slows most teams down is not a lack of AI. It is work that travels by hand between people, spreadsheets and systems that were never connected.</p>
-          <p data-i18n="qi.p2">So we start with the work itself. We map how it actually runs, then pick the simplest thing that fixes it: a sharper process, software built around it, or AI where it genuinely pays for itself.</p>
-          <ul class="jump">
-            <li><a href="#process" data-i18n="qi.j1">Process optimisation</a></li>
-            <li><a href="#approach" data-i18n="qi.j2">Our approach</a></li>
-            <li><a href="#ai" data-i18n="qi.j3">AI where it helps</a></li>
-            <li><a href="#deliver" data-i18n="qi.j4">What we deliver</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
   </section>
 
-  <!-- ══ PROCESS OPTIMISATION ══ -->
-  <section class="section" id="process">
-    <div class="container">
-      <div class="plate-rule"><span class="mono" data-i18n="qp.label">Process optimisation</span></div>
-      <div class="split">
-        <div>
-          <h2 data-i18n="qp.h2">Process optimisation and automation.</h2>
-          <p class="lead" data-i18n="qp.lead">Fewer manual steps, fewer handovers, fewer things falling through. Built on the systems you already run.</p>
-          <svg class="dgm" viewBox="0 0 400 150" role="img" aria-labelledby="mapTitle" style="margin-top:34px">
-            <title id="mapTitle" data-i18n="qp.figalt">A workflow mapped as steps with a decision point, the repeating branch taken over by software</title>
-            <g class="box">
-              <rect x="1" y="52" width="70" height="30" rx="4"/>
-              <rect x="121" y="52" width="70" height="30" rx="4"/>
-              <rect x="266" y="10" width="70" height="30" rx="4"/>
-              <rect x="266" y="94" width="70" height="30" rx="4"/>
-            </g>
-            <path class="box" d="M226 47 246 67 226 87 206 67Z"/>
-            <g class="lbl">
-              <text x="12" y="71">INTAKE</text>
-              <text x="132" y="71">CHECK</text>
-              <text x="277" y="29">APPROVE</text>
-              <text x="277" y="113">QUEUE</text>
-              <text x="207" y="138">RULE</text>
-            </g>
-            <g class="wire"><path d="M71 67 H121"/><path d="M191 67 H206"/><path d="M246 67 H256 Q266 67 266 57 V40"/></g>
-            <path class="hot" d="M246 67 H256 Q266 67 266 77 V94"/>
-            <text class="lbl lbl-hot" x="346" y="113">AUTO</text>
-          </svg>
-        </div>
-        <div>
-          <ul class="spec">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="qp.b1">We map how the work really flows, not how the procedure says it should</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="qp.b2">Repeating steps taken over by software, with people kept in the decisions</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="qp.b3">Connects to the software and workflows you already have</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="qp.b4">An honest answer first: sometimes the fix is a process, not a project</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="qp.b5">Price and timeline agreed before a line of code is written</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="qp.b6">Scales with your organisation, documented so your team owns it</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ WHAT WE DELIVER — bento ══ -->
+  <!-- ══ 2 · SERVICES ══ -->
   <section class="section" id="deliver">
     <div class="container">
       <div class="plate-rule"><span class="mono" data-i18n="qd.label">What we deliver</span></div>
-      <div class="head">
-        <h2 data-i18n="qd.h2">Four kinds of work.</h2>
-        <p class="deck" data-i18n="qd.deck">Most projects sit across two or three of these. We start from the problem, not from a fixed stack.</p>
-      </div>
+      <h2 class="section-h" data-i18n="qd.h2">Four kinds of work.</h2>
 
-      <div class="bento">
-        <a class="tile bento-a" href="services.html#automation">
-          <div class="tile-head"><span class="mono" data-i18n="qd1.tag">Process</span></div>
+      <div class="cards">
+        <a class="card" href="services.html#automation">
+          <svg class="iso" viewBox="0 0 300 170" aria-hidden="true">
+            <g class="riser"><path d="M150,66 V150"/></g>
+            <polygon class="plane" points="46,150 150,98 254,150 150,202"/>
+            <polygon class="tile" points="64,56 150,13 236,56 150,99"/>
+            <polygon class="tile" points="64,86 150,43 236,86 150,129"/>
+            <polygon class="tile hot-tile" points="64,116 150,73 236,116 150,159"/>
+            <path class="link hot" d="M64,56 86,67 86,97 108,108 108,138"/>
+          </svg>
           <h3 data-i18n="qd1.h">Process automation</h3>
-          <p data-i18n="qd1.p">Statements, invoices and incoming email read, sorted and routed. Approval flows that run across systems instead of inboxes.</p>
-          <div class="tile-art">
-            <svg class="dgm" viewBox="0 0 420 86" aria-hidden="true">
-              <g class="box">
-                <rect x="1" y="28" width="66" height="28" rx="4"/>
-                <rect x="109" y="28" width="66" height="28" rx="4"/>
-                <rect x="217" y="2" width="66" height="28" rx="4"/>
-                <rect x="217" y="54" width="66" height="28" rx="4"/>
-                <rect x="325" y="28" width="66" height="28" rx="4"/>
-              </g>
-              <g class="lbl">
-                <text x="11" y="46">INBOX</text>
-                <text x="119" y="46">READ</text>
-                <text x="227" y="20">ROUTE</text>
-                <text x="227" y="72">FLAG</text>
-                <text x="335" y="46">DONE</text>
-              </g>
-              <g class="wire"><path d="M67 42 H109"/><path d="M175 42 H196 Q207 42 207 53 V68 H217"/><path d="M283 68 H299 Q310 68 310 57 V42 H325"/></g>
-              <path class="hot" d="M175 42 H196 Q207 42 207 31 V16 H217"/>
-              <path class="hot" d="M283 16 H299 Q310 16 310 27 V42 H325"/>
-            </svg>
-          </div>
-          <div class="tile-foot"><span class="mono" data-i18n="qd.more">Read more →</span><span class="tile-anchor" data-i18n="qd1.a">FLOW</span></div>
+          <p data-i18n="qd1.p">Statements, invoices and email read, sorted and routed automatically.</p>
+          <span class="card-anchor" data-i18n="qd1.a">Process.</span>
         </a>
 
-        <a class="tile bento-b" href="services.html#ai">
-          <div class="tile-head"><span class="mono" data-i18n="qd3.tag">AI</span></div>
-          <h3 data-i18n="qd3.h">AI assistants &amp; extraction</h3>
-          <p data-i18n="qd3.p">Assistants on your own documents, extraction tuned to your own forms, and decision support that follows your business rules.</p>
-          <div class="tile-art">
-            <svg class="dgm" viewBox="0 0 300 200" aria-hidden="true">
-              <rect class="box" x="1" y="1" width="122" height="162" rx="5"/>
-              <g class="wire" stroke-width="5" stroke-linecap="round" opacity=".28">
-                <path d="M14 24 H88"/><path d="M14 40 H104"/><path d="M14 56 H72"/>
-                <path d="M14 88 H104"/><path d="M14 104 H60"/>
-                <path d="M14 136 H96"/><path d="M14 152 H78"/>
-              </g>
-              <rect class="hot" x="10" y="112" width="86" height="14" rx="3"/>
-              <text class="lbl" x="1" y="182">invoice-2291.pdf</text>
-              <path class="hot flow-run" d="M123 119 H154"/>
-              <rect class="fill" x="158" y="60" width="140" height="78" rx="6"/>
-              <rect class="box" x="158" y="60" width="140" height="78" rx="6"/>
-              <text class="lbl" x="170" y="82">FIELD · TOTAL</text>
-              <text x="170" y="108" style="font-family:var(--mono);font-size:15px;fill:var(--ink)">SRD 4.182,00</text>
-              <g class="lbl lbl-hot"><text x="170" y="128">SOURCE: P.2 L.14</text></g>
-              <rect class="hot" x="162" y="118" width="4" height="4" rx="1"/>
-            </svg>
-          </div>
-          <div class="tile-foot"><span class="mono" data-i18n="qd.more">Read more →</span><span class="tile-anchor" data-i18n="qd3.a">SOURCE</span></div>
+        <a class="card" href="services.html#platform">
+          <svg class="iso" viewBox="0 0 300 170" aria-hidden="true">
+            <polygon class="plane" points="52,138 150,89 248,138 150,187"/>
+            <polygon class="tile" points="70,120 150,80 230,120 150,160"/>
+            <polygon class="tile" points="70,96 150,56 230,96 150,136"/>
+            <polygon class="tile hot-tile" points="70,72 150,32 230,72 150,112"/>
+            <g class="link"><path d="M114,66 150,48"/><path d="M130,74 166,56"/><path d="M146,82 182,64"/></g>
+          </svg>
+          <h3 data-i18n="qd2.h">Custom software</h3>
+          <p data-i18n="qd2.p">Operations platforms and web apps built around how you actually work.</p>
+          <span class="card-anchor" data-i18n="qd2.a">Software.</span>
         </a>
 
-        <a class="tile bento-c" href="services.html#platform">
-          <div class="tile-head"><span class="mono" data-i18n="qd2.tag">Software</span></div>
-          <h3 data-i18n="qd2.h">Custom software &amp; platforms</h3>
-          <p data-i18n="qd2.p">Operations platforms, work-order systems, web apps and full SaaS products, built around how your business actually works.</p>
-          <div class="tile-art">
-            <svg class="dgm" viewBox="0 0 280 110" aria-hidden="true">
-              <rect class="box" x="1" y="1" width="278" height="108" rx="5"/>
-              <path class="wire" d="M72 1 V109"/>
-              <path class="wire" d="M1 25 H279"/>
-              <g class="wire" stroke-width="4" stroke-linecap="round" opacity=".3">
-                <path d="M14 44 H58"/><path d="M14 60 H52"/><path d="M14 76 H58"/><path d="M14 92 H46"/>
-              </g>
-              <rect class="hot" x="10" y="38" width="52" height="12" rx="3"/>
-              <g class="box"><rect x="88" y="38" width="86" height="26" rx="3"/><rect x="186" y="38" width="80" height="26" rx="3"/><rect x="88" y="76" width="178" height="22" rx="3"/></g>
-              <g class="lbl"><text x="12" y="18">CORE</text><text x="96" y="54">ORDERS</text><text x="194" y="54">TEAM</text><text x="96" y="91">ACTIVITY</text></g>
-            </svg>
-          </div>
-          <div class="tile-foot"><span class="mono" data-i18n="qd.more">Read more →</span><span class="tile-anchor" data-i18n="qd2.a">BUILT</span></div>
+        <a class="card" href="services.html#ai">
+          <svg class="iso" viewBox="0 0 300 170" aria-hidden="true">
+            <polygon class="plane" points="52,150 150,101 248,150 150,199"/>
+            <polygon class="tile" points="62,112 150,68 238,112 150,156"/>
+            <g class="link"><path d="M94,112 150,84"/><path d="M110,120 166,92"/><path d="M126,128 182,100"/></g>
+            <path class="link hot" d="M126,128 182,100" stroke-width="3"/>
+            <g class="riser"><path d="M196,52 V86"/></g>
+            <polygon class="face-l" points="166,38 196,53 196,75 166,60"/>
+            <polygon class="face-r" points="196,53 226,38 226,60 196,75"/>
+            <polygon class="face-t" points="166,38 196,23 226,38 196,53"/>
+            <path class="link hot flow-run" d="M196,86 182,100"/>
+          </svg>
+          <h3 data-i18n="qd3.h">AI assistants</h3>
+          <p data-i18n="qd3.p">Answers from your own documents, always with the source named.</p>
+          <span class="card-anchor" data-i18n="qd3.a">AI.</span>
         </a>
 
-        <a class="tile bento-d" href="services.html#dashboards">
-          <div class="tile-head"><span class="mono" data-i18n="qd4.tag">Insight</span></div>
-          <h3 data-i18n="qd4.h">Data, integrations &amp; dashboards</h3>
-          <p data-i18n="qd4.p">CRM, ERP, payment and messaging integrations, with dashboards on data flows you can actually trust.</p>
-          <div class="tile-art">
-            <svg class="dgm" viewBox="0 0 280 110" aria-hidden="true">
-              <g class="box"><rect x="1" y="4" width="72" height="24" rx="12"/><rect x="1" y="43" width="72" height="24" rx="12"/><rect x="1" y="82" width="72" height="24" rx="12"/></g>
-              <g class="lbl"><text x="16" y="20">CRM</text><text x="16" y="59">ERP</text><text x="16" y="98">PAY</text></g>
-              <g class="wire"><path d="M73 16 H112 Q126 16 126 30 V48"/><path d="M73 55 H126"/><path d="M73 94 H112 Q126 94 126 80 V62"/></g>
-              <rect class="hot" x="130" y="40" width="54" height="30" rx="5"/>
-              <text class="lbl lbl-hot" x="139" y="59">HUB</text>
-              <path class="hot" d="M184 55 H206"/>
-              <rect class="box" x="208" y="28" width="70" height="54" rx="4"/>
-              <g class="wire" stroke-width="3" opacity=".4"><path d="M218 72 V58"/><path d="M230 72 V48"/><path d="M242 72 V62"/><path d="M254 72 V40"/><path d="M266 72 V52"/></g>
-              <path class="wire" d="M214 72 H272"/>
-            </svg>
-          </div>
-          <div class="tile-foot"><span class="mono" data-i18n="qd.more">Read more →</span><span class="tile-anchor" data-i18n="qd4.a">CONNECTED</span></div>
-        </a>
-      </div>
-
-      <div style="display:flex;flex-wrap:wrap;gap:28px;margin-top:34px">
-        <a class="arrow-link" href="services.html"><span data-i18n="qd.l1">All services and recent projects</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <a class="arrow-link" href="insights.html"><span data-i18n="qd.l2">Read our insights</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        <a class="card" href="services.html#dashboards">
+          <svg class="iso" viewBox="0 0 300 170" aria-hidden="true">
+            <polygon class="plane" points="52,148 150,99 248,148 150,197"/>
+            <g class="riser"><path d="M100,124 V100"/><path d="M126,137 V97"/><path d="M152,150 V86"/><path d="M178,137 V101"/><path d="M204,124 V74"/></g>
+            <g class="bar">
+              <polygon points="88,100 100,94 112,100 100,106"/>
+              <polygon points="114,97 126,91 138,97 126,103"/>
+              <polygon points="140,86 152,80 164,86 152,92"/>
+              <polygon points="166,101 178,95 190,101 178,107"/>
+            </g>
+            <polygon class="bar hot-tile" points="192,74 204,68 216,74 204,80"/>
+          </svg>
+          <h3 data-i18n="qd4.h">Data &amp; dashboards</h3>
+          <p data-i18n="qd4.p">CRM, ERP and payment systems connected, with numbers you can trust.</p>
+          <span class="card-anchor" data-i18n="qd4.a">Insight.</span>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ══ APPROACH — four steps ══ -->
+  <!-- ══ 3 · HOW WE WORK ══ -->
   <section class="section" id="approach">
     <div class="container">
-      <div class="plate-rule"><span class="mono" data-i18n="qa.label">Our approach</span></div>
-      <div class="head">
-        <h2 data-i18n="qa.h2">Four steps, in the open.</h2>
-        <p class="deck" data-i18n="qa.deck">You work directly with the person building your system. Weekly progress you can see, nothing in a black box.</p>
-      </div>
+      <div class="plate-rule"><span class="mono" data-i18n="qa.label">How we work</span></div>
+      <h2 class="section-h" data-i18n="qa.h2">Four steps, in the open.</h2>
+
       <div class="steps">
         <article class="step">
-          <figure class="step-sheet">
-            <img src="steps/step-01-conversation.jpg" width="1312" height="819" alt="A working session with a client team, mapping how their work runs today" loading="lazy" decoding="async" />
-            <span>01</span>
-          </figure>
+          <svg class="iso" viewBox="0 0 200 120" aria-hidden="true">
+            <polygon class="plane" points="24,92 100,54 176,92 100,130"/>
+            <polygon class="face-l" points="44,62 70,75 70,91 44,78"/><polygon class="face-r" points="70,75 96,62 96,78 70,91"/><polygon class="face-t" points="44,62 70,49 96,62 70,75"/>
+            <polygon class="face-l" points="104,62 130,75 130,91 104,78"/><polygon class="face-r" points="130,75 156,62 156,78 130,91"/><polygon class="face-t hot-tile" points="104,62 130,49 156,62 130,75"/>
+            <path class="link hot" d="M96,62 104,62"/>
+          </svg>
           <span class="step-n">01</span>
           <h3 data-i18n="qa1.h">Analysis &amp; intake</h3>
-          <p data-i18n="qa1.p">We sit with the team that does the work and write down how it actually runs today.</p>
-          <span class="step-out"><b data-i18n="qa.out">You get</b><span data-i18n="qa1.o">Your current workflow, written down and agreed</span></span>
+          <p data-i18n="qa1.p">We sit with your team and write down how the work runs.</p>
         </article>
+
         <article class="step">
-          <figure class="step-sheet">
-            <img src="steps/step-03-agree.jpg" width="1312" height="819" alt="Signing off the one-page plan before the build starts" loading="lazy" decoding="async" />
-            <span>02</span>
-          </figure>
+          <svg class="iso" viewBox="0 0 200 120" aria-hidden="true">
+            <polygon class="plane" points="24,92 100,54 176,92 100,130"/>
+            <g class="riser"><path d="M100,82 V96"/></g>
+            <polygon class="tile" points="46,56 100,29 154,56 100,83"/>
+            <g class="link"><path d="M70,56 100,41"/><path d="M80,61 110,46"/><path d="M90,66 112,55"/></g>
+            <path class="link hot" d="M98,71 106,75 122,62" stroke-width="2.4"/>
+          </svg>
           <span class="step-n">02</span>
           <h3 data-i18n="qa2.h">Design &amp; agreement</h3>
-          <p data-i18n="qa2.p">A plan on one page: what gets built, what it costs, how long it takes. Agreed before we start.</p>
-          <span class="step-out"><b data-i18n="qa.out">You get</b><span data-i18n="qa2.o">One page with the scope, the price and the date</span></span>
+          <p data-i18n="qa2.p">One page: what gets built, what it costs, when it is done.</p>
         </article>
+
         <article class="step">
-          <figure class="step-sheet">
-            <img src="steps/step-04-build.jpg" width="1312" height="819" alt="Two people testing a working build together on screen" loading="lazy" decoding="async" />
-            <span>03</span>
-          </figure>
+          <svg class="iso" viewBox="0 0 200 120" aria-hidden="true">
+            <polygon class="plane" points="24,92 100,54 176,92 100,130"/>
+            <polygon class="face-l" points="62,78 100,97 100,112 62,93"/><polygon class="face-r" points="100,97 138,78 138,93 100,112"/><polygon class="face-t" points="62,78 100,59 138,78 100,97"/>
+            <polygon class="face-l" points="72,58 100,72 100,85 72,71"/><polygon class="face-r" points="100,72 128,58 128,71 100,85"/><polygon class="face-t" points="72,58 100,44 128,58 100,72"/>
+            <polygon class="face-t hot-tile" points="82,38 100,29 118,38 100,47"/>
+            <g class="riser"><path d="M100,47 V44"/></g>
+          </svg>
           <span class="step-n">03</span>
           <h3 data-i18n="qa3.h">Build &amp; testing</h3>
-          <p data-i18n="qa3.p">Short cycles on your own data, with something visible every week and your team testing along the way.</p>
-          <span class="step-out"><b data-i18n="qa.out">You get</b><span data-i18n="qa3.o">Something working to try, every week</span></span>
+          <p data-i18n="qa3.p">Short cycles on your own data, something to try every week.</p>
         </article>
+
         <article class="step">
-          <figure class="step-sheet">
-            <img src="steps/step-05-handover.jpg" width="1312" height="819" alt="A finished system being handed over to the client team" loading="lazy" decoding="async" />
-            <span>04</span>
-          </figure>
+          <svg class="iso" viewBox="0 0 200 120" aria-hidden="true">
+            <polygon class="plane" points="24,92 100,54 176,92 100,130"/>
+            <polygon class="face-l" points="56,74 90,91 90,106 56,89"/><polygon class="face-r" points="90,91 124,74 124,89 90,106"/><polygon class="face-t" points="56,74 90,57 124,74 90,91"/>
+            <path class="link hot flow-run" d="M124,66 158,49"/>
+            <path class="link hot" d="M150,42 160,47 155,57"/>
+          </svg>
           <span class="step-n">04</span>
           <h3 data-i18n="qa4.h">Launch &amp; support</h3>
-          <p data-i18n="qa4.p">Documented, handed over, and we stay reachable for the year after go-live.</p>
-          <span class="step-out"><b data-i18n="qa.out">You get</b><span data-i18n="qa4.o">The code, the documentation and a year of support</span></span>
+          <p data-i18n="qa4.p">Documented, handed over, and we stay reachable for a year.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ══ AI, RESPONSIBLY ══ -->
-  <section class="section" id="ai">
-    <div class="container">
-      <div class="plate-rule"><span class="mono" data-i18n="qai.label">AI where it helps</span></div>
-      <div class="head">
-        <h2 data-i18n="qai.h2">AI applied responsibly, on your own data.</h2>
-        <p class="deck" data-i18n="qai.p">We only reach for AI when it clearly beats the alternative. When we do, it runs on your own documents and data, inside an environment you control, and it names its source so nobody has to take an answer on faith.</p>
-      </div>
-
-      <div class="arch">
-        <svg class="dgm arch-dgm" viewBox="0 0 900 150" role="img" aria-labelledby="archTitle">
-          <title id="archTitle" data-i18n="qai.figalt">Your systems and your documents on either side of an assistant that runs inside your environment and cites the document it answered from</title>
-          <rect class="box" x="1" y="30" width="190" height="90" rx="6"/>
-          <text class="lbl" x="18" y="56" data-i18n="dg.sys">YOUR SYSTEMS</text>
-          <g class="wire" stroke-width="4" stroke-linecap="round" opacity=".3"><path d="M18 76 H120"/><path d="M18 92 H96"/><path d="M18 108 H132"/></g>
-
-          <rect class="box" x="709" y="30" width="190" height="90" rx="6"/>
-          <text class="lbl" x="726" y="56" data-i18n="dg.docs">YOUR DOCUMENTS</text>
-          <g class="wire" stroke-width="4" stroke-linecap="round" opacity=".3"><path d="M726 76 H828"/><path d="M726 92 H804"/><path d="M726 108 H840"/></g>
-
-          <rect class="fill" x="330" y="18" width="240" height="114" rx="8"/>
-          <rect class="hot" x="330" y="18" width="240" height="114" rx="8"/>
-          <text class="lbl lbl-hot" x="350" y="44">ASSISTANT</text>
-          <text class="lbl" x="350" y="64" data-i18n="dg.env">RUNS IN YOUR ENVIRONMENT</text>
-          <g transform="translate(418 76) scale(.42)">
-            <path d="M50 50V23 M50 50 26 66 M50 50 74 66" stroke="var(--accent)" stroke-width="8" stroke-linecap="round" fill="none"/>
-            <circle cx="50" cy="23" r="9" fill="var(--accent)"/><circle cx="26" cy="66" r="9" fill="var(--accent)"/>
-            <circle cx="74" cy="66" r="9" fill="var(--accent)"/><circle cx="50" cy="50" r="13" fill="var(--accent)"/>
-          </g>
-
-          <path class="wire" d="M191 60 H330"/>
-          <text class="lbl" x="214" y="52" data-i18n="dg.question">QUESTION</text>
-          <path class="hot" d="M330 100 H191"/>
-          <text class="lbl lbl-hot" x="214" y="120" data-i18n="dg.answer">ANSWER + SOURCE</text>
-
-          <path class="wire" d="M709 60 H570"/>
-          <text class="lbl" x="596" y="52" data-i18n="dg.retrieve">RETRIEVE</text>
-          <path class="hot" d="M570 100 H709"/>
-          <text class="lbl lbl-hot" x="596" y="120" data-i18n="dg.cited">CITED</text>
-        </svg>
-
-        <div class="arch-cols">
-          <div class="arch-col">
-            <h3 data-i18n="qai.t1h">Your data stays yours</h3>
-            <p data-i18n="qai.t1p">Runs in your own environment or a hosting setup you approve. Nothing is used to train someone else&rsquo;s model.</p>
-          </div>
-          <div class="arch-col">
-            <h3 data-i18n="qai.t2h">Every answer has a source</h3>
-            <p data-i18n="qai.t2p">Assistants answer only from your own documents and quote the file they took it from.</p>
-          </div>
-          <div class="arch-col">
-            <h3 data-i18n="qai.t3h">A person stays in the loop</h3>
-            <p data-i18n="qai.t3p">Anything the system is unsure about is flagged for a human instead of being guessed at.</p>
-          </div>
-        </div>
-
-        <blockquote class="quote">
-          <p data-i18n="qai.q">No company data leaking into someone else&rsquo;s model, and no answer you cannot trace back to a document.</p>
-          <cite data-i18n="qai.qc">Aryan Tikai · founder, Intellect Core</cite>
-        </blockquote>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══ TRUST ══ -->
+  <!-- ══ 4 · WHY ══ -->
   <section class="section" id="trust">
     <div class="container">
-      <div class="plate-rule"><span class="mono" data-i18n="qt.label">Why clients trust us</span></div>
-      <div class="head">
-        <h2 data-i18n="qt.h2">A small firm, working in the open.</h2>
-        <p class="deck" data-i18n="qt.deck">No account managers, no juniors learning on your project. You work directly with the person who builds your system — and everything we agree is on paper before we start.</p>
-      </div>
+      <div class="plate-rule"><span class="mono" data-i18n="qt.label">Why Intellect Core</span></div>
+      <h2 class="section-h" data-i18n="qt.h2">A small firm, working in the open.</h2>
 
-      <div class="promises">
-        <article class="promise">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg>
-          <h3 data-i18n="qt1.h">You work with the founder</h3>
-          <p data-i18n="qt1.p">Aryan Tikai takes the call, writes the plan and builds the system. The person you speak to on day one is the same person at go-live.</p>
-        </article>
-        <article class="promise">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-7-4-7 4z"/><path d="M9 9h6M9 13h4"/></svg>
-          <h3 data-i18n="qt2.h">Price and timeline fixed up front</h3>
-          <p data-i18n="qt2.p">One page, agreed before a line of code is written: what gets built, what it costs, when it is done. No hourly surprises halfway through.</p>
-        </article>
-        <article class="promise">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-          <h3 data-i18n="qt3.h">Your data stays under your control</h3>
-          <p data-i18n="qt3.p">Systems run in your own environment or a hosting setup you approve. We work to GDPR principles and keep an eye on the EU AI Act, so compliance is designed in rather than bolted on.</p>
-        </article>
-        <article class="promise">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h11l5 5v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M14 5v6h6"/></svg>
-          <h3 data-i18n="qt4.h">Documented, handed over, no lock-in</h3>
-          <p data-i18n="qt4.p">You get the code, the documentation and a team that knows how it works. If you ever want to continue without us, you can.</p>
-        </article>
-      </div>
+      <div class="why">
+        <div class="why-list">
+          <article class="why-item">
+            <h3 data-i18n="qt1.h">You work with the founder</h3>
+            <p data-i18n="qt1.p">Aryan Tikai takes the call, writes the plan and builds the system.</p>
+          </article>
+          <article class="why-item">
+            <h3 data-i18n="qt2.h">Price fixed up front</h3>
+            <p data-i18n="qt2.p">Agreed on one page before a line of code is written.</p>
+          </article>
+          <article class="why-item">
+            <h3 data-i18n="qt3.h">Your data stays yours</h3>
+            <p data-i18n="qt3.p">Runs in your own environment. Every AI answer names its source.</p>
+          </article>
+          <article class="why-item">
+            <h3 data-i18n="qt4.h">Documented, no lock-in</h3>
+            <p data-i18n="qt4.p">You get the code and the docs. Continue without us any time.</p>
+          </article>
+        </div>
 
-      <!-- Facts strip. Add the KKF registration number here once the company
-           is registered, and partner badges (Make, n8n) once approved. -->
-      <ul class="facts">
-        <li><span class="fact-k" data-i18n="qt.f1k">Based in</span><span class="fact-v" data-i18n="qt.f1v">Paramaribo, Suriname · working worldwide</span></li>
-        <li><span class="fact-k" data-i18n="qt.f2k">Reachable</span><span class="fact-v" data-i18n="qt.f2v">Directly, by WhatsApp or email — and for a year after go-live</span></li>
-        <li><span class="fact-k" data-i18n="qt.f3k">First step</span><span class="fact-v" data-i18n="qt.f3v">A free quickscan, with an honest answer on whether to automate at all</span></li>
-      </ul>
+        <figure class="founder">
+          <img src="steps/step-01-conversation.jpg" width="1312" height="819" alt="Aryan Tikai in a first conversation with a client" loading="lazy" decoding="async" />
+          <figcaption>
+            <blockquote data-i18n="qai.q">No company data leaking into someone else&rsquo;s model, and no answer you cannot trace back to a document.</blockquote>
+            <cite data-i18n="qai.qc">Aryan Tikai · founder, Intellect Core</cite>
+          </figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
-  <!-- ══ CTA ══ -->
+  <!-- ══ 5 · CTA ══ -->
   <section class="section" id="ready">
     <div class="container">
       <div class="cta">
         <div>
           <h2 data-i18n="qr.h3">Ready to make the work simpler?</h2>
-          <p data-i18n="qr.p">Tell us what is costing your team time. We will say honestly whether it is worth automating, and what it would take.</p>
+          <p data-i18n="qr.p">Tell us what is costing your team time. We will answer honestly.</p>
         </div>
         <div class="cta-btns">
           <a class="btn btn-primary" href="book-a-free-call.html" data-i18n="qr.cta1">Schedule a conversation</a>
