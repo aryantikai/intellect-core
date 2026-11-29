@@ -7,18 +7,11 @@
 <meta name="description" content="Tell us what your team spends time on. Pick what fits, describe the task in a few words, and we come back within one working day. The first conversation is free." />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://intellectcore.net/book-a-free-call.html" />
-<meta name="theme-color" content="#eef4fd" />
+<meta name="theme-color" content="#0A0A0C" />
+<meta name="color-scheme" content="dark" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-<script>
-/* Force light mode. The theme toggle was removed, so this site does not
-   flip to dark based on OS preference anymore. Clears any old preference. */
-(function(){try{localStorage.removeItem("ic-theme")}catch(e){}
-  document.documentElement.setAttribute("data-theme","light");
-})();
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/plus-jakarta-sans-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin.woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body data-page="book">
@@ -27,27 +20,29 @@
 <header class="site-header" id="siteHeader">
   <div class="container hdr">
     <a class="brand" href="/" aria-label="Intellect Core, home">
-      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
-        <rect width="100" height="100" rx="26" fill="#1b4dd8"/>
-        <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
-          <path fill="none" d="M50 50V23 M50 50 26 66 M50 50 74 66"/>
-          <circle cx="50" cy="23" r="7.5" stroke="none"/>
-          <circle cx="26" cy="66" r="7.5" stroke="none"/>
-          <circle cx="74" cy="66" r="7.5" stroke="none"/>
-          <circle cx="50" cy="50" r="11" stroke="none"/>
-        </g>
+      <svg class="glyph" viewBox="0 0 100 100" aria-hidden="true" fill="none">
+        <path d="M50 50V23 M50 50 26 66 M50 50 74 66" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="50" cy="23" r="8" fill="currentColor"/>
+        <circle cx="26" cy="66" r="8" fill="currentColor"/>
+        <circle cx="74" cy="66" r="8" fill="currentColor"/>
+        <circle cx="50" cy="50" r="12" fill="currentColor"/>
       </svg>
-      <span style="color:var(--ink)"><b>Intellect</b> <span>Core</span></span>
+      <span><b>Intellect</b> <span class="light">Core</span></span>
     </a>
+
     <nav class="nav" id="navMenu" aria-label="Main">
       <a href="/" data-i18n="nav.home">Home</a>
       <a href="services.html" data-i18n="nav.services">Services</a>
       <a href="insights.html" data-i18n="nav.insights">Insights</a>
       <a href="about.html" data-i18n="nav.about">About us</a>
+      <div class="sheet-cta">
+        <a class="btn btn-primary" href="book-a-free-call.html" data-i18n="nav.plan">Plan a conversation</a>
+      </div>
     </nav>
+
     <div class="hdr-end">
       <a class="btn-book" href="book-a-free-call.html">
-        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
         <span data-i18n="nav.plan">Plan a conversation</span>
       </a>
       <div class="langseg" role="group" aria-label="Language / Taal">
@@ -55,8 +50,8 @@
         <button type="button" data-lang="nl" aria-pressed="false">NL</button>
       </div>
       <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
-        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        <span class="nt-label" data-i18n="nav.menu">Menu</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span data-i18n="nav.menu">Menu</span>
       </button>
     </div>
   </div>
@@ -73,11 +68,11 @@
   <!-- ══ BOOK CONTACT ══ -->
   <section class="section" id="top">
     <div class="container">
-      <div class="contact rv">
+      <div class="contact">
         <div>
-          <span class="label accent" data-i18n="ct.label">Book a free call</span>
+          <div class="plate-rule"><span class="mono" data-i18n="ct.label">Book a free call</span></div>
           <h1 data-i18n="ct.h2">Tell us what you need.</h1>
-          <p class="lead measure" data-i18n="ct.p">Pick what fits best, describe the task in a few words, and we will come back to you within one working day. The first conversation is free.</p>
+          <p class="lead" data-i18n="ct.p">Pick what fits best, describe the task in a few words, and we will come back to you within one working day. The first conversation is free.</p>
 
           <div class="ways">
             <a class="way" href="https://wa.me/5978174543?text=Hi%20Intellect%20Core%2C%20I%27d%20like%20to%20talk%20about%20a%20project" target="_blank" rel="noopener">
@@ -193,31 +188,28 @@
   <div class="container">
     <div class="foot">
       <div class="foot-brand">
-        <a class="brand" href="/" style="margin:0">
-          <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
-            <rect width="100" height="100" rx="26" fill="#1b4dd8"/>
-            <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
-              <path fill="none" d="M50 50V23 M50 50 26 66 M50 50 74 66"/>
-              <circle cx="50" cy="23" r="7.5" stroke="none"/><circle cx="26" cy="66" r="7.5" stroke="none"/>
-              <circle cx="74" cy="66" r="7.5" stroke="none"/><circle cx="50" cy="50" r="11" stroke="none"/>
-            </g>
+        <a class="brand" href="/">
+          <svg class="glyph" viewBox="0 0 100 100" aria-hidden="true" fill="none">
+            <path d="M50 50V23 M50 50 26 66 M50 50 74 66" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="50" cy="23" r="8" fill="currentColor"/><circle cx="26" cy="66" r="8" fill="currentColor"/>
+            <circle cx="74" cy="66" r="8" fill="currentColor"/><circle cx="50" cy="50" r="12" fill="currentColor"/>
           </svg>
-          <span style="color:var(--ink)"><b>Intellect</b> <span>Core</span></span>
+          <span><b>Intellect</b> <span class="light">Core</span></span>
         </a>
         <p class="foot-about" data-i18n="ft.about">Custom software and automation for the work that is still done by hand. Built in Paramaribo, running worldwide.</p>
       </div>
       <div>
-        <h5 data-i18n="ft.nav">Navigation</h5>
+        <h2 class="foot-h" data-i18n="ft.nav">Navigation</h2>
         <ul>
           <li><a href="/" data-i18n="nav.home">Home</a></li>
           <li><a href="services.html" data-i18n="nav.services">Services</a></li>
           <li><a href="insights.html" data-i18n="nav.insights">Insights</a></li>
           <li><a href="about.html" data-i18n="nav.about">About us</a></li>
-          <li><a href="book-a-free-call.html" data-i18n="nav.book">Book a free call</a></li>
+          <li><a href="book-a-free-call.html" class="current" data-i18n="nav.book">Book a free call</a></li>
         </ul>
       </div>
       <div>
-        <h5 data-i18n="ft.touch">Contact</h5>
+        <h2 class="foot-h" data-i18n="ft.touch">Contact</h2>
         <ul>
           <li><a href="https://wa.me/5978174543" target="_blank" rel="noopener">WhatsApp +597 817 4543</a></li>
           <li><a href="mailto:hello@intellectcore.net">hello@intellectcore.net</a></li>
