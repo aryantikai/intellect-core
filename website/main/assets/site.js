@@ -120,7 +120,12 @@ var CONFIG = {
     "qh.b1":"Uw data blijft op uw eigen systemen",
     "qh.b2":"Prijs en planning vooraf afgesproken",
     "qh.b3":"Gedocumenteerd en overgedragen aan uw team",
-    "qh.cap":"INTELLECT CORE · HOE HET WERK LOOPT",
+    "qh.cap":"Intellect Core · hoe het werk loopt",
+    "qh.chip":"Intake","qh.card":"Met de hand → één systeem",
+    "dg.question":"VRAAG","dg.answer":"ANTWOORD + BRON","dg.retrieve":"OPHALEN","dg.cited":"MET BRON",
+    "dg.sys":"UW SYSTEMEN","dg.docs":"UW DOCUMENTEN","dg.env":"DRAAIT IN UW OMGEVING",
+    "dg.fields":"3 VELDEN · 1 TER CONTROLE","dg.q1":"WELKE KLANTEN BETAALDEN TE LAAT IN Q1?",
+    "dg.dayslate":"DAGEN TE LAAT","dg.r1":"N.V. ATLAS · 14 DAGEN","dg.r2":"DELTA B.V. · 9 DAGEN","dg.r3":"KROON N.V. · 6 DAGEN","dg.photo":"FOTO","dg.yes":"JA","dg.date":"DATUM","dg.amount":"BEDRAG",
 
     "qi.label":"AI-diensten &amp; procesoptimalisatie",
     "qi.h2":"Oplossingen die werken in uw bedrijf, met of zonder AI.",

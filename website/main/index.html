@@ -7,7 +7,7 @@
 <meta name="description" content="Intellect Core develops smart digital solutions for the work your team still does by hand: process optimisation, custom software and AI where it genuinely helps. Based in Paramaribo, Suriname, working worldwide." />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://intellectcore.net/" />
-<meta name="theme-color" content="#0A0A0C" />
+<meta name="theme-color" content="#0b1420" />
 <meta name="color-scheme" content="dark" />
 <meta name="geo.region" content="SR" />
 <meta name="geo.placename" content="Paramaribo" />
@@ -97,52 +97,49 @@
           </div>
         </div>
 
-        <!-- The one authored moment: work arriving by hand, converging, leaving as one system. -->
-        <svg class="dgm" viewBox="0 0 420 300" role="img" aria-labelledby="flowTitle">
-          <title id="flowTitle" data-i18n="qh.figalt">Work arriving by hand from email, PDFs and spreadsheets, converging into one system that feeds the ledger and a dashboard</title>
-          <text class="lbl" x="2" y="26">BY HAND</text>
-          <g class="box">
-            <rect x="2" y="38" width="96" height="30" rx="4"/>
-            <rect x="2" y="80" width="96" height="30" rx="4"/>
-            <rect x="2" y="122" width="96" height="30" rx="4"/>
-            <rect x="2" y="164" width="96" height="30" rx="4"/>
-          </g>
-          <g class="lbl">
-            <text x="14" y="57">EMAIL</text>
-            <text x="14" y="99">PDF</text>
-            <text x="14" y="141">SPREADSHEET</text>
-            <text x="14" y="183">FORM</text>
-          </g>
-          <g class="wire flow-run">
-            <path d="M98 53 H150 Q164 53 164 67 V143"/>
-            <path d="M98 95 H150 Q164 95 164 109 V143"/>
-            <path d="M98 137 H164"/>
-            <path d="M98 179 H150 Q164 179 164 165 V151"/>
-          </g>
-          <rect class="fill" x="168" y="112" width="84" height="54" rx="8"/>
-          <rect class="hot" x="168" y="112" width="84" height="54" rx="8"/>
-          <g transform="translate(196 126) scale(.28)">
-            <path d="M50 50V23 M50 50 26 66 M50 50 74 66" stroke="var(--accent)" stroke-width="8" stroke-linecap="round" fill="none"/>
-            <circle cx="50" cy="23" r="9" fill="var(--accent)"/>
-            <circle cx="26" cy="66" r="9" fill="var(--accent)"/>
-            <circle cx="74" cy="66" r="9" fill="var(--accent)"/>
-            <circle cx="50" cy="50" r="13" fill="var(--accent)"/>
-          </g>
-          <text class="lbl lbl-hot" x="168" y="182">ONE SYSTEM</text>
-          <path class="hot flow-run" d="M252 139 H286 Q300 139 300 125 V100 H318"/>
-          <path class="hot flow-run" d="M252 139 H286 Q300 139 300 153 V178 H318"/>
-          <g class="box">
-            <rect x="318" y="84" width="100" height="32" rx="4"/>
-            <rect x="318" y="162" width="100" height="32" rx="4"/>
-          </g>
-          <g class="lbl">
-            <text x="330" y="104">LEDGER</text>
-            <text x="330" y="182">DASHBOARD</text>
-          </g>
-          <text class="lbl" x="318" y="26">AUTOMATED</text>
-          <path class="wire" d="M2 250 H418" opacity=".3"/>
-          <text class="lbl" x="2" y="270" data-i18n="qh.cap">INTELLECT CORE · HOW THE WORK MOVES</text>
-        </svg>
+        <!-- The work, mapped. The live flow card sits over the sheet;
+             it carries the one authored moment on the page. -->
+        <div class="hero-stack">
+          <figure class="sheet">
+            <div class="sheet-img">
+              <span class="sheet-chip"><i></i><span data-i18n="qh.chip">Intake</span></span>
+              <img src="steps/step-02-map.jpg" width="1312" height="819" alt="A client team mapping their workflow step by step on a whiteboard" loading="eager" decoding="async" fetchpriority="high" />
+            </div>
+            <figcaption class="sheet-bar">
+              <span data-i18n="qh.cap">Intellect Core · how the work moves</span>
+              <b>01 / 04</b>
+            </figcaption>
+          </figure>
+
+          <div class="hero-card">
+            <div class="hero-card-h"><span data-i18n="qh.card">By hand → one system</span><b>LIVE</b></div>
+            <svg class="dgm" viewBox="0 0 300 92" role="img" aria-labelledby="flowTitle">
+              <title id="flowTitle" data-i18n="qh.figalt">Work arriving by hand from email, PDFs and spreadsheets, converging into one system that feeds the ledger and a dashboard</title>
+              <g class="box">
+                <rect x="1" y="2" width="62" height="20" rx="4"/>
+                <rect x="1" y="28" width="62" height="20" rx="4"/>
+                <rect x="1" y="54" width="62" height="20" rx="4"/>
+              </g>
+              <g class="lbl"><text x="9" y="16">EMAIL</text><text x="9" y="42">PDF</text><text x="9" y="68">SHEET</text></g>
+              <g class="wire flow-run">
+                <path d="M63 12 H84 Q94 12 94 22 V38"/>
+                <path d="M63 38 H94"/>
+                <path d="M63 64 H84 Q94 64 94 54 V46"/>
+              </g>
+              <rect class="fill" x="98" y="24" width="56" height="30" rx="7"/>
+              <rect class="hot" x="98" y="24" width="56" height="30" rx="7"/>
+              <g transform="translate(116 30) scale(.19)">
+                <path d="M50 50V23 M50 50 26 66 M50 50 74 66" stroke="var(--accent)" stroke-width="9" stroke-linecap="round" fill="none"/>
+                <circle cx="50" cy="23" r="10" fill="var(--accent)"/><circle cx="26" cy="66" r="10" fill="var(--accent)"/>
+                <circle cx="74" cy="66" r="10" fill="var(--accent)"/><circle cx="50" cy="50" r="14" fill="var(--accent)"/>
+              </g>
+              <path class="hot flow-run" d="M154 39 H176 Q186 39 186 29 V14 H206"/>
+              <path class="hot flow-run" d="M154 39 H176 Q186 39 186 49 V64 H206"/>
+              <g class="box"><rect x="206" y="4" width="92" height="20" rx="4"/><rect x="206" y="54" width="92" height="20" rx="4"/></g>
+              <g class="lbl"><text x="214" y="18">LEDGER</text><text x="214" y="68">DASHBOARD</text></g>
+            </svg>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -347,24 +344,40 @@
       </div>
       <div class="steps">
         <article class="step">
+          <figure class="step-sheet">
+            <img src="steps/step-01-conversation.jpg" width="1312" height="819" alt="A working session with a client team, mapping how their work runs today" loading="lazy" decoding="async" />
+            <span>01</span>
+          </figure>
           <span class="step-n">01</span>
           <h3 data-i18n="qa1.h">Analysis &amp; intake</h3>
           <p data-i18n="qa1.p">We sit with the team that does the work and write down how it actually runs today.</p>
           <span class="step-out"><b data-i18n="qa.out">You get</b><span data-i18n="qa1.o">Your current workflow, written down and agreed</span></span>
         </article>
         <article class="step">
+          <figure class="step-sheet">
+            <img src="steps/step-03-agree.jpg" width="1312" height="819" alt="Signing off the one-page plan before the build starts" loading="lazy" decoding="async" />
+            <span>02</span>
+          </figure>
           <span class="step-n">02</span>
           <h3 data-i18n="qa2.h">Design &amp; agreement</h3>
           <p data-i18n="qa2.p">A plan on one page: what gets built, what it costs, how long it takes. Agreed before we start.</p>
           <span class="step-out"><b data-i18n="qa.out">You get</b><span data-i18n="qa2.o">One page with the scope, the price and the date</span></span>
         </article>
         <article class="step">
+          <figure class="step-sheet">
+            <img src="steps/step-04-build.jpg" width="1312" height="819" alt="Two people testing a working build together on screen" loading="lazy" decoding="async" />
+            <span>03</span>
+          </figure>
           <span class="step-n">03</span>
           <h3 data-i18n="qa3.h">Build &amp; testing</h3>
           <p data-i18n="qa3.p">Short cycles on your own data, with something visible every week and your team testing along the way.</p>
           <span class="step-out"><b data-i18n="qa.out">You get</b><span data-i18n="qa3.o">Something working to try, every week</span></span>
         </article>
         <article class="step">
+          <figure class="step-sheet">
+            <img src="steps/step-05-handover.jpg" width="1312" height="819" alt="A finished system being handed over to the client team" loading="lazy" decoding="async" />
+            <span>04</span>
+          </figure>
           <span class="step-n">04</span>
           <h3 data-i18n="qa4.h">Launch &amp; support</h3>
           <p data-i18n="qa4.p">Documented, handed over, and we stay reachable for the year after go-live.</p>
@@ -387,17 +400,17 @@
         <svg class="dgm arch-dgm" viewBox="0 0 900 150" role="img" aria-labelledby="archTitle">
           <title id="archTitle" data-i18n="qai.figalt">Your systems and your documents on either side of an assistant that runs inside your environment and cites the document it answered from</title>
           <rect class="box" x="1" y="30" width="190" height="90" rx="6"/>
-          <text class="lbl" x="18" y="56">YOUR SYSTEMS</text>
+          <text class="lbl" x="18" y="56" data-i18n="dg.sys">YOUR SYSTEMS</text>
           <g class="wire" stroke-width="4" stroke-linecap="round" opacity=".3"><path d="M18 76 H120"/><path d="M18 92 H96"/><path d="M18 108 H132"/></g>
 
           <rect class="box" x="709" y="30" width="190" height="90" rx="6"/>
-          <text class="lbl" x="726" y="56">YOUR DOCUMENTS</text>
+          <text class="lbl" x="726" y="56" data-i18n="dg.docs">YOUR DOCUMENTS</text>
           <g class="wire" stroke-width="4" stroke-linecap="round" opacity=".3"><path d="M726 76 H828"/><path d="M726 92 H804"/><path d="M726 108 H840"/></g>
 
           <rect class="fill" x="330" y="18" width="240" height="114" rx="8"/>
           <rect class="hot" x="330" y="18" width="240" height="114" rx="8"/>
           <text class="lbl lbl-hot" x="350" y="44">ASSISTANT</text>
-          <text class="lbl" x="350" y="64">RUNS IN YOUR ENVIRONMENT</text>
+          <text class="lbl" x="350" y="64" data-i18n="dg.env">RUNS IN YOUR ENVIRONMENT</text>
           <g transform="translate(418 76) scale(.42)">
             <path d="M50 50V23 M50 50 26 66 M50 50 74 66" stroke="var(--accent)" stroke-width="8" stroke-linecap="round" fill="none"/>
             <circle cx="50" cy="23" r="9" fill="var(--accent)"/><circle cx="26" cy="66" r="9" fill="var(--accent)"/>
@@ -405,14 +418,14 @@
           </g>
 
           <path class="wire" d="M191 60 H330"/>
-          <text class="lbl" x="214" y="52">QUESTION</text>
+          <text class="lbl" x="214" y="52" data-i18n="dg.question">QUESTION</text>
           <path class="hot" d="M330 100 H191"/>
-          <text class="lbl lbl-hot" x="214" y="120">ANSWER + SOURCE</text>
+          <text class="lbl lbl-hot" x="214" y="120" data-i18n="dg.answer">ANSWER + SOURCE</text>
 
           <path class="wire" d="M709 60 H570"/>
-          <text class="lbl" x="596" y="52">RETRIEVE</text>
+          <text class="lbl" x="596" y="52" data-i18n="dg.retrieve">RETRIEVE</text>
           <path class="hot" d="M570 100 H709"/>
-          <text class="lbl lbl-hot" x="596" y="120">CITED</text>
+          <text class="lbl lbl-hot" x="596" y="120" data-i18n="dg.cited">CITED</text>
         </svg>
 
         <div class="arch-cols">
