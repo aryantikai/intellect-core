@@ -104,6 +104,106 @@ var CONFIG = {
   });
 })();
 
+/* ── HERO NETWORK ────────────────────────────────────────────────
+   Drifting nodes that link up when they come close: the logo mark,
+   scaled to the whole hero. Thin blue lines on paper.
+   It stops drawing when the hero scrolls away and when the tab is
+   hidden, so it is not burning a phone battery further down the page.
+   ──────────────────────────────────────────────────────────────── */
+(function(){
+  var cv=document.getElementById("heroNet");
+  if(!cv)return;
+  if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){
+    cv.parentElement.querySelector("canvas").style.display="none";return;
+  }
+  var ctx=cv.getContext&&cv.getContext("2d");
+  if(!ctx)return;
+
+  var dpr=Math.min(window.devicePixelRatio||1,2);
+  var W=0,H=0,pts=[],raf=0,onScreen=true,visible=!document.hidden;
+
+  function build(){
+    var r=cv.parentElement.getBoundingClientRect();
+    W=Math.round(r.width);H=Math.round(r.height);
+    if(W<=0||H<=0)return;
+    cv.width=Math.max(1,W*dpr);cv.height=Math.max(1,H*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.max(18,Math.min(54,Math.round(W*H/17000)));
+    pts=[];
+    for(var i=0;i<n;i++){
+      var core=i%7===0;                         /* a few bigger "cores" */
+      pts.push({
+        x:Math.random()*W, y:Math.random()*H,
+        vx:(Math.random()-.5)*.26, vy:(Math.random()-.5)*.26,
+        r:core?2.6+Math.random()*1.1:1+Math.random()*1.2,
+        core:core
+      });
+    }
+  }
+
+  var LINK=138,LINK2=LINK*LINK;
+
+  function frame(){
+    raf=0;
+    if(!(onScreen&&visible&&W>0)){return}
+    ctx.clearRect(0,0,W,H);
+    var i,j,p;
+    for(i=0;i<pts.length;i++){
+      p=pts[i];p.x+=p.vx;p.y+=p.vy;
+      if(p.x<-25)p.x=W+25;else if(p.x>W+25)p.x=-25;
+      if(p.y<-25)p.y=H+25;else if(p.y>H+25)p.y=-25;
+    }
+    var linkRGB="27,77,216";
+    var dotFill="rgba(46,139,255,.46)";
+    var coreFill="rgba(14,111,140,.52)";
+    ctx.lineWidth=1;
+    for(i=0;i<pts.length;i++){
+      for(j=i+1;j<pts.length;j++){
+        var a=pts[i],b=pts[j],dx=a.x-b.x,dy=a.y-b.y,d2=dx*dx+dy*dy;
+        if(d2<LINK2){
+          var o=(1-Math.sqrt(d2)/LINK)*.34;
+          ctx.strokeStyle="rgba("+linkRGB+","+o.toFixed(3)+")";
+          ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+        }
+      }
+    }
+    for(i=0;i<pts.length;i++){
+      p=pts[i];
+      ctx.fillStyle=p.core?coreFill:dotFill;
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.2832);ctx.fill();
+    }
+    kick();
+  }
+  function kick(){if(!raf&&onScreen&&visible)raf=requestAnimationFrame(frame)}
+  function stop(){if(raf){cancelAnimationFrame(raf);raf=0}}
+
+  document.addEventListener("visibilitychange",function(){
+    visible=!document.hidden; visible?kick():stop();
+  });
+
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(en){
+      onScreen=en[0].isIntersecting;
+      onScreen?kick():stop();
+    },{threshold:0}).observe(cv.parentElement);
+  }
+
+  var rt;
+  function remeasure(){clearTimeout(rt);rt=setTimeout(function(){build();kick()},160)}
+  window.addEventListener("resize",remeasure);
+  window.addEventListener("load",remeasure);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(remeasure);
+  if("ResizeObserver" in window){
+    var seenFirst=false;
+    new ResizeObserver(function(){
+      if(!seenFirst){seenFirst=true;return}   /* skip the initial fire */
+      remeasure();
+    }).observe(cv.parentElement);
+  }
+
+  build();kick();
+})();
+
 /* ── EN / NL ─────────────────────────────────────────────────────── */
 (function(){
   var NL={

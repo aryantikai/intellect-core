@@ -89,41 +89,7 @@
 
   <!-- 1 · HERO -->
   <section class="s-hero" id="top">
-    <!-- Threads converging the way the mark does: three lines meeting at a
-         centre. Drawn once, behind the words, and masked out at the edges. -->
-    <svg class="threads" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs>
-        <linearGradient id="tfade" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#fff" stop-opacity="0"/>
-          <stop offset="34%" stop-color="#fff" stop-opacity="1"/>
-          <stop offset="78%" stop-color="#fff" stop-opacity="1"/>
-          <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
-        </linearGradient>
-        <mask id="tmask">
-          <rect width="1440" height="620" fill="url(#tfade)"/>
-        </mask>
-      </defs>
-      <g mask="url(#tmask)" fill="none" stroke="var(--accent)" stroke-linecap="round">
-        <g class="t-far">
-          <path d="M-40 92 C 300 92, 430 300, 720 300 S 1140 92, 1480 92"/>
-          <path d="M-40 150 C 320 150, 440 300, 720 300 S 1120 150, 1480 150"/>
-          <path d="M-40 528 C 300 528, 430 320, 720 320 S 1140 528, 1480 528"/>
-          <path d="M-40 470 C 320 470, 440 320, 720 320 S 1120 470, 1480 470"/>
-        </g>
-        <g class="t-mid">
-          <path d="M-40 212 C 350 212, 470 302, 720 302 S 1090 212, 1480 212"/>
-          <path d="M-40 408 C 350 408, 470 318, 720 318 S 1090 408, 1480 408"/>
-          <path d="M-40 300 H 1480"/>
-        </g>
-        <g class="t-node">
-          <circle cx="720" cy="310" r="5"/>
-          <circle cx="398" cy="258" r="3"/>
-          <circle cx="1042" cy="258" r="3"/>
-          <circle cx="398" cy="362" r="3"/>
-          <circle cx="1042" cy="362" r="3"/>
-        </g>
-      </g>
-    </svg>
+    <div class="hero-net" aria-hidden="true"><canvas id="heroNet"></canvas></div>
 
     <div class="container">
       <h1 data-i18n="h.h1">Working smarter starts with the right system.</h1>
