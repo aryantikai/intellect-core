@@ -6,9 +6,11 @@
 # Allow only the public website files (the deployable static site)
 !/.gitignore
 !/wrangler.jsonc
+!/wrangler.coreparse.jsonc
 !/website/
 /website/*
 !/website/main/
+!/website/coreparse/
 
 # wrangler files
 .wrangler

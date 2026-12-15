@@ -1,0 +1,3 @@
+# Core Parse moved to its own subdomain (website/coreparse, wrangler.coreparse.jsonc).
+/technical/demo https://coreparse.intellectcore.net/ 301
+/technical/demo/* https://coreparse.intellectcore.net/ 301
