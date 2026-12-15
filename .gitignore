@@ -7,10 +7,12 @@
 !/.gitignore
 !/wrangler.jsonc
 !/wrangler.coreparse.jsonc
+!/wrangler.coreinsight.jsonc
 !/website/
 /website/*
 !/website/main/
 !/website/coreparse/
+!/website/coreinsight/
 
 # wrangler files
 .wrangler
