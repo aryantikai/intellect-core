@@ -782,7 +782,12 @@ a.way:hover{color:var(--ink)}
 }
 
 /* the quiet second route into the request flow */
-.c-alt{margin-top:22px;text-align:center;font-size:.93rem}
+.c-alt{
+  /* p{max-width:68ch} caps this box well short of the container, so without
+     the auto margin it sits left of the centred heading and buttons. */
+  margin:22px auto 0;max-width:60ch;
+  text-align:center;font-size:.93rem;color:var(--ink-3);
+}
 .c-alt-l{text-align:left;margin:0 0 clamp(22px,2.6vw,32px)}
 .c-alt a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .c-alt a:hover{color:var(--accent-hover)}

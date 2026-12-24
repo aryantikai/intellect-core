@@ -678,8 +678,8 @@ var CONFIG = {
     "q6.tel":"Telefoon of WhatsApp <i data-i18n=\"q.opt\">(optioneel)</i>",
     "q6.sum":"Uw aanvraag",
     "q6.send":"Verstuur mijn aanvraag",
-    "c.alt":"Liever eerst uitschrijven? Beschrijf uw aanvraag in zes korte stappen.",
-    "ct.alt":"Nog niet zeker wat u nodig heeft? Doorloop een aanvraag in zes korte stappen."
+    "c.alt":"Liever eerst uitschrijven? <a href=\"/request\">Beschrijf uw aanvraag in zes korte stappen.</a>",
+    "ct.alt":"Nog niet zeker wat u nodig heeft? <a href=\"/request\">Doorloop een aanvraag in zes korte stappen.</a>"
   };
   var EN={},ENP={};
   var segs=[].slice.call(document.querySelectorAll(".langseg button"));
