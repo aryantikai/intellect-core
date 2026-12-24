@@ -28,7 +28,7 @@
 <main class="wrap">
   <section id="start">
     <h1>Core Scan</h1>
-    <p class="lead" data-t="lead">Take a photo of a receipt, form, letter or note. You get the contents back as structured data.</p>
+    <p class="lead" id="lead-text" data-t="lead">Take a photo of a receipt, form, letter or note. You get the contents back as structured data.</p>
 
     <div class="drop" id="drop">
       <p class="drop-title" data-t="drop">Drop a photo here, or paste one</p>
@@ -36,11 +36,11 @@
         <button type="button" class="btn primary" id="pick" data-t="pick">Choose a photo</button>
         <button type="button" class="btn" id="snap" data-t="snap">Take a photo</button>
       </div>
-      <p class="small" data-t="formats">One photo at a time: JPG, PNG or WebP.</p>
+      <p class="small" data-t="formats">One free scan, no account needed. To download the result we ask for your name and contact details.</p>
       <input type="file" id="file" accept="image/*" hidden />
       <input type="file" id="camera" accept="image/*" capture="environment" hidden />
     </div>
-    <p class="small privacy"><span data-t="privacy">Your photo is sent to Google Gemini to be read, and Google may use it to improve its services. We do not store it. Do not upload IDs, medical records or other confidential documents.</span>
+    <p class="small privacy" id="privacy"><span data-t="privacy">Your photo is sent to Google Gemini to be read, and Google may use it to improve its services. We do not store it. Do not upload IDs, medical records or other confidential documents.</span>
       <a href="https://intellectcore.net/privacybeleid.html" data-t="policy">Privacy policy</a></p>
   </section>
 
@@ -54,26 +54,52 @@
         <p class="type" id="type"></p>
         <h2 id="title" tabindex="-1"></h2>
         <p id="summary"></p>
-        <p class="small" data-t="check">Check the result against your photo. You can correct every value before you copy or download it.</p>
-        <div class="row">
-          <button type="button" class="btn primary" id="copy" data-t="copy">Copy</button>
-          <button type="button" class="btn" id="csv" data-t="csv">Download for Excel (CSV)</button>
-          <button type="button" class="btn" id="json" data-t="json">Download JSON</button>
-        </div>
+        <p class="small" data-t="check">Check the result against your photo. You can correct every value before you download it.</p>
+
+        <div class="row"><button type="button" class="btn primary" id="jump" data-t="jump">Get it in Excel or Google Sheets</button></div>
+
         <div id="fields"></div>
         <div id="tables"></div>
-        <details id="raw"><summary data-t="raw">Full text</summary><pre id="text"></pre></details>
+        <details id="raw"><summary data-t="raw">Full text</summary><pre id="text"></pre><p class="small" id="more" data-t="more">You get the rest of the text with your download.</p></details>
+
+        <form class="get" id="lead" novalidate>
+          <h3 data-t="lead.h">Get this in Excel or Google Sheets</h3>
+          <p data-t="lead.p">Leave your name and an email address or phone number. Your download opens straight away.</p>
+          <div class="pair">
+            <div><label for="name" data-t="lead.name">Name</label><input type="text" id="name" name="name" autocomplete="name" maxlength="100" /></div>
+            <div><label for="contact" data-t="lead.contact">Email or phone</label><input type="text" id="contact" name="contact" maxlength="120" /></div>
+          </div>
+          <input type="checkbox" name="botcheck" id="botcheck" tabindex="-1" autocomplete="off" hidden />
+          <p class="error" id="leadError" role="alert" hidden></p>
+          <button type="submit" class="btn primary" id="unlock" data-t="lead.b">Unlock my download</button>
+          <p class="small"><span data-t="lead.note">We only use this to contact you about Core Scan. No newsletter.</span>
+            <a href="https://intellectcore.net/privacybeleid.html" data-t="policy">Privacy policy</a></p>
+        </form>
+
+        <div class="get" id="files" hidden>
+          <h3 id="filesTitle" tabindex="-1" data-t="files.h">Your data is ready</h3>
+          <div class="row">
+            <button type="button" class="btn primary" id="xlsx" data-t="xlsx">Download for Excel</button>
+            <button type="button" class="btn" id="sheets" data-t="sheets">Copy for Google Sheets</button>
+            <button type="button" class="btn" id="copy" data-t="copy">Copy as text</button>
+            <button type="button" class="btn" id="json" data-t="json">Download JSON</button>
+          </div>
+          <p class="small" id="pasted" role="status"><span id="pastedText" hidden><span data-t="pasted">Copied. Click cell A1 in an empty sheet and paste (Ctrl+V).</span>
+            <a href="https://sheets.new" target="_blank" rel="noopener" data-t="open">Open a new Google Sheet</a></span></p>
+        </div>
       </div>
-      <button type="button" class="btn" id="again" data-t="again">Scan another photo</button>
     </div>
   </section>
 
   <section class="cta">
     <div>
-      <h2 data-t="cta.h">Want this running in your own process?</h2>
+      <h2 id="ctaTitle" data-t="cta.h">Want this running in your own process?</h2>
       <p data-t="cta.p">We connect it to your bookkeeping, spreadsheet or Telegram, in your own environment.</p>
     </div>
-    <a class="btn primary" href="https://intellectcore.net/book-a-free-call.html" data-t="cta.b">Book a free call</a>
+    <div class="row">
+      <a class="btn primary" href="https://intellectcore.net/book-a-free-call.html" data-t="cta.b">Book a free call</a>
+      <a class="btn" id="wa" href="https://wa.me/5978174543" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
   </section>
 </main>
 </body>

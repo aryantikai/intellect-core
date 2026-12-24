@@ -2,6 +2,12 @@
 // Everything else is a static file, served by Cloudflare from public/.
 import { MAX_BYTES, ScanError, imageType, readPhoto } from "./scan.js";
 
+// Set after a scan that worked, so a failed photo does not cost the free scan.
+// The page reads this cookie too. Clearing it gives another scan; the counters
+// per IP address and per day below are what protects the AI bill.
+const USED = "cs-used=1";
+const USED_COOKIE = `${USED}; Path=/; Max-Age=31536000; Secure; SameSite=Strict`;
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -11,7 +17,7 @@ export default {
     if (request.headers.get("origin") !== url.origin) return json({ error: "forbidden" }, 403);
 
     try {
-      return json(await scan(request, env, url));
+      return json(await scan(request, env, url), 200, { "set-cookie": USED_COOKIE });
     } catch (err) {
       if (!(err instanceof ScanError)) console.error("Unexpected:", err);
       else if (err.status >= 500) console.error("Scan failed:", err.message);
@@ -21,6 +27,8 @@ export default {
 };
 
 async function scan(request, env, url) {
+  const cookies = (request.headers.get("cookie") || "").split(/;\s*/);
+  if (cookies.includes(USED)) throw new ScanError("used", 403);
   if (!env.GEMINI_API_KEY) throw new ScanError("ai_failed", 503, "GEMINI_API_KEY is not set");
 
   const length = Number(request.headers.get("content-length"));
@@ -60,7 +68,7 @@ export class Quota {
     }
     const total = (await this.storage.get("total")) || 0;
     const mine = (await this.storage.get(key)) || 0;
-    if (mine >= Number(this.env.SCANS_PER_VISITOR)) return Response.json({ blocked: "limit_visitor" });
+    if (mine >= Number(this.env.SCANS_PER_IP)) return Response.json({ blocked: "limit_ip" });
     if (total >= Number(this.env.SCANS_PER_DAY)) return Response.json({ blocked: "limit_day" });
     await this.storage.put({ total: total + 1, [key]: mine + 1 });
     return Response.json({ blocked: null });
@@ -71,9 +79,9 @@ export class Quota {
   }
 }
 
-function json(data, status = 200) {
+function json(data, status = 200, headers = {}) {
   return Response.json(data, {
     status,
-    headers: { "cache-control": "no-store", "x-content-type-options": "nosniff" },
+    headers: { "cache-control": "no-store", "x-content-type-options": "nosniff", ...headers },
   });
 }

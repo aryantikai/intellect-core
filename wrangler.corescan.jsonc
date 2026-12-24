@@ -13,12 +13,14 @@
     "directory": "./website/corescan/public",
     "run_worker_first": ["/api/*"]
   },
-  // Counts scans per day, so a public page cannot run up the AI bill.
+  // Every visitor gets one free scan (a cookie, see src/index.js). These counters
+  // per day are the backstop, so a public page cannot run up the AI bill. An
+  // office or a mobile network can share one IP, so that limit is well above one.
   "durable_objects": { "bindings": [{ "name": "QUOTA", "class_name": "Quota" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Quota"] }],
   "vars": {
     "GEMINI_MODEL": "gemini-3.5-flash-lite",
-    "SCANS_PER_VISITOR": 10,
+    "SCANS_PER_IP": 30,
     "SCANS_PER_DAY": 200
   },
   // Wrangler creates the DNS record and certificate on deploy.
