@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Start a request · Intellect Core</title>
+<meta name="description" content="Tell us what you need, step by step. Six short steps, about five minutes. You get a summary of your own request and we come back within one working day." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://intellectcore.net/request.html" />
+<meta name="theme-color" content="#eef4fd" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/plus-jakarta-sans-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin.woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body data-page="request">
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container hdr">
+    <a class="brand" href="/" aria-label="Intellect Core, home">
+      <svg class="glyph" viewBox="0 0 100 100" aria-hidden="true">
+        <rect width="100" height="100" rx="26" fill="#1b4dd8"/>
+        <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+          <path fill="none" d="M50 50V23 M50 50 26 66 M50 50 74 66"/>
+          <circle cx="50" cy="23" r="7.5" stroke="none"/>
+          <circle cx="26" cy="66" r="7.5" stroke="none"/>
+          <circle cx="74" cy="66" r="7.5" stroke="none"/>
+          <circle cx="50" cy="50" r="11" stroke="none"/>
+        </g>
+      </svg>
+      <span><b>Intellect</b> <span class="light">Core</span></span>
+    </a>
+
+    <nav class="nav" id="navMenu" aria-label="Main">
+      <a href="/" data-i18n="nav.home">Home</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="insights.html" data-i18n="nav.insights">Insights</a>
+      <a href="about.html" data-i18n="nav.about">About us</a>
+      <div class="sheet-cta">
+        <a class="btn btn-primary" href="book-a-free-call.html" data-i18n="nav.plan">Plan a conversation</a>
+      </div>
+    </nav>
+
+    <div class="hdr-end">
+      <a class="btn-book" href="book-a-free-call.html">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>
+        <span data-i18n="nav.plan">Plan a conversation</span>
+      </a>
+      <div class="langseg" role="group" aria-label="Language / Taal">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="nl" aria-pressed="false">NL</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navMenu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span data-i18n="nav.menu">Menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="container crumbs" aria-label="Breadcrumb">
+    <a href="/" data-i18n="nav.home">Home</a>
+    <i aria-hidden="true">/</i>
+    <span aria-current="page" data-i18n="nav.request">Start a request</span>
+  </nav>
+
+  <section class="section" id="top">
+    <div class="container wz-wrap">
+
+      <div class="wz-head">
+        <div class="plate-rule"><span class="mono" data-i18n="rq.label">Start a request</span></div>
+        <h1 data-i18n="rq.h1">Tell us what you need.</h1>
+        <p class="lead" data-i18n="rq.p">Six short steps, about five minutes. You do not need to know the solution yet. At the end you get a summary of your own request, and we come back within one working day.</p>
+      </div>
+
+      <!-- progress -->
+      <ol class="wz-steps" id="wzSteps" aria-label="Progress">
+        <li data-step="1" class="is-now"><span class="n">1</span><span class="t" data-i18n="rq.s1">Your need</span></li>
+        <li data-step="2"><span class="n">2</span><span class="t" data-i18n="rq.s2">Solution</span></li>
+        <li data-step="3"><span class="n">3</span><span class="t" data-i18n="rq.s3">Details</span></li>
+        <li data-step="4"><span class="n">4</span><span class="t" data-i18n="rq.s4">Data</span></li>
+        <li data-step="5"><span class="n">5</span><span class="t" data-i18n="rq.s5">Value</span></li>
+        <li data-step="6"><span class="n">6</span><span class="t" data-i18n="rq.s6">Check</span></li>
+      </ol>
+
+      <div class="form-card wz" id="wzCard">
+        <form id="reqForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+          <input type="hidden" name="access_key" id="rqKey" value="">
+          <input type="hidden" name="subject" id="rqSubject" value="New request via intellectcore.net">
+          <input type="hidden" name="from_name" value="intellectcore.net">
+          <input type="hidden" name="replyto" id="rqReply" value="">
+          <input type="hidden" name="message" id="rqMessage" value="">
+          <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+
+          <!-- ══ 1 · YOUR NEED ══ -->
+          <section class="wz-panel is-now" data-panel="1" aria-labelledby="pt1">
+            <h2 class="wz-t" id="pt1" data-i18n="q1.h">Your need</h2>
+            <p class="wz-d" data-i18n="q1.d">In your own words. You do not need to know the solution yet.</p>
+
+            <div class="fg">
+              <label for="qTitle" data-i18n="q1.name">Give your request a short name</label>
+              <input id="qTitle" name="Request name" type="text" required maxlength="80" placeholder="e.g. Monthly bank statements into the ledger" data-i18n-ph="q1.name.ph">
+            </div>
+
+            <div class="fg">
+              <label for="qNeed" data-i18n="q1.need">What do you want to solve or make easier?</label>
+              <textarea id="qNeed" name="The need" required placeholder="Describe the situation and what is missing now." data-i18n-ph="q1.need.ph"></textarea>
+              <div class="chips chips-add" role="group" aria-label="Suggestions">
+                <button type="button" class="chip chip-add" data-add="Every month we spend a lot of time on " data-add-nl="Elke maand kost het ons veel tijd om " data-i18n="q1.a1">Every month we spend a lot of time on&nbsp;…</button>
+                <button type="button" class="chip chip-add" data-add="We retype the same information into " data-add-nl="Wij typen dezelfde gegevens over in " data-i18n="q1.a2">We retype the same information into&nbsp;…</button>
+                <button type="button" class="chip chip-add" data-add="We cannot find or trust the figures about " data-add-nl="Wij kunnen de cijfers niet vertrouwen over " data-i18n="q1.a3">We cannot trust the figures about&nbsp;…</button>
+                <button type="button" class="chip chip-add" data-add="People keep asking me about " data-add-nl="Mensen blijven mij vragen naar " data-i18n="q1.a4">People keep asking me about&nbsp;…</button>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label data-i18n="q1.now">How do you do this now?</label>
+              <div class="chips" role="group" aria-labelledby="pt1">
+                <label class="chip"><input type="checkbox" name="Doing it now" value="In Excel"><span data-i18n="q1.n1">In Excel</span></label>
+                <label class="chip"><input type="checkbox" name="Doing it now" value="By hand on paper"><span data-i18n="q1.n2">By hand on paper</span></label>
+                <label class="chip"><input type="checkbox" name="Doing it now" value="In email or WhatsApp"><span data-i18n="q1.n3">In email or WhatsApp</span></label>
+                <label class="chip"><input type="checkbox" name="Doing it now" value="In an existing system"><span data-i18n="q1.n4">In an existing system</span></label>
+                <label class="chip"><input type="checkbox" name="Doing it now" value="Someone does it full time"><span data-i18n="q1.n5">Someone does it full time</span></label>
+                <label class="chip"><input type="checkbox" name="Doing it now" value="Not at all yet"><span data-i18n="q1.n6">Not at all yet</span></label>
+              </div>
+            </div>
+          </section>
+
+          <!-- ══ 2 · KIND OF SOLUTION ══ -->
+          <section class="wz-panel" data-panel="2" aria-labelledby="pt2" hidden>
+            <h2 class="wz-t" id="pt2" data-i18n="q2.h">Kind of solution</h2>
+            <p class="wz-d" data-i18n="q2.d">Pick what comes closest. We will tell you honestly if something else fits better.</p>
+
+            <div class="fg">
+              <label data-i18n="q2.goal">What do you want to be able to do?</label>
+              <div class="chips chips-one" role="radiogroup" aria-labelledby="pt2">
+                <label class="chip"><input type="radio" name="Goal" value="Follow figures and trends" required><span data-i18n="q2.g1">Follow figures and trends</span></label>
+                <label class="chip"><input type="radio" name="Goal" value="Ask questions in my own words"><span data-i18n="q2.g2">Ask questions in my own words</span></label>
+                <label class="chip"><input type="radio" name="Goal" value="Handle documents faster"><span data-i18n="q2.g3">Handle documents faster</span></label>
+                <label class="chip"><input type="radio" name="Goal" value="Enter, check or approve information"><span data-i18n="q2.g4">Enter, check or approve information</span></label>
+                <label class="chip"><input type="radio" name="Goal" value="Let the work run by itself"><span data-i18n="q2.g5">Let the work run by itself</span></label>
+                <label class="chip"><input type="radio" name="Goal" value="Something else"><span data-i18n="q2.g6">Something else</span></label>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label data-i18n="q2.kind">Which kind of solution is that?</label>
+              <div class="pick-grid" role="radiogroup" aria-labelledby="pt2">
+                <label class="pick-card">
+                  <input type="radio" name="Kind of solution" value="Automation" required>
+                  <span class="pick-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="pick-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h13M4 12h10M4 18h8"/><path d="m18 15 3 3-3 3"/></svg></span>
+                  <span class="pick-name" data-i18n="q2.k1.n">Automation</span>
+                  <span class="pick-desc" data-i18n="q2.k1.d">Work that runs by itself</span>
+                </label>
+                <label class="pick-card">
+                  <input type="radio" name="Kind of solution" value="AI assistant">
+                  <span class="pick-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="pick-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9z"/></svg></span>
+                  <span class="pick-name" data-i18n="q2.k2.n">AI assistant</span>
+                  <span class="pick-desc" data-i18n="q2.k2.d">Answers from your own documents</span>
+                </label>
+                <label class="pick-card">
+                  <input type="radio" name="Kind of solution" value="Document processing">
+                  <span class="pick-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="pick-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h5"/></svg></span>
+                  <span class="pick-name" data-i18n="q2.k3.n">Document processing</span>
+                  <span class="pick-desc" data-i18n="q2.k3.d">Invoices, statements, receipts</span>
+                </label>
+                <label class="pick-card">
+                  <input type="radio" name="Kind of solution" value="Dashboard or report">
+                  <span class="pick-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="pick-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M6 14 10 10l3 3 5-7"/></svg></span>
+                  <span class="pick-name" data-i18n="q2.k4.n">Dashboard or report</span>
+                  <span class="pick-desc" data-i18n="q2.k4.d">Figures at a glance</span>
+                </label>
+                <label class="pick-card">
+                  <input type="radio" name="Kind of solution" value="Application">
+                  <span class="pick-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="pick-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
+                  <span class="pick-name" data-i18n="q2.k5.n">Application</span>
+                  <span class="pick-desc" data-i18n="q2.k5.d">Screens your team works in</span>
+                </label>
+                <label class="pick-card">
+                  <input type="radio" name="Kind of solution" value="Not sure, please advise">
+                  <span class="pick-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+                  <span class="pick-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.2a2.8 2.8 0 1 1 3.2 3.9v1.2"/><path d="M12.4 17.3h.01"/></svg></span>
+                  <span class="pick-name" data-i18n="q2.k6.n">Not sure</span>
+                  <span class="pick-desc" data-i18n="q2.k6.d">Look at it and advise me</span>
+                </label>
+              </div>
+            </div>
+          </section>
+
+          <!-- ══ 3 · DETAILS ══ -->
+          <section class="wz-panel" data-panel="3" aria-labelledby="pt3" hidden>
+            <h2 class="wz-t" id="pt3" data-i18n="q3.h">Details</h2>
+            <p class="wz-d" data-i18n="q3.d">A best guess is fine. These answers tell us how big the job really is.</p>
+
+            <div class="fg fg-row">
+              <div class="fg-col">
+                <label for="qFreq" data-i18n="q3.freq">How often does this happen?</label>
+                <select id="qFreq" name="How often">
+                  <option value="" data-i18n="q3.pick">Choose…</option>
+                  <option value="Several times a day" data-i18n="q3.f1">Several times a day</option>
+                  <option value="Daily" data-i18n="q3.f2">Daily</option>
+                  <option value="Weekly" data-i18n="q3.f3">Weekly</option>
+                  <option value="Monthly" data-i18n="q3.f4">Monthly</option>
+                  <option value="A few times a year" data-i18n="q3.f5">A few times a year</option>
+                  <option value="I do not know" data-i18n="q3.dk">I do not know</option>
+                </select>
+              </div>
+              <div class="fg-col">
+                <label for="qTime" data-i18n="q3.time">How much time does it cost each time?</label>
+                <select id="qTime" name="Time it costs">
+                  <option value="" data-i18n="q3.pick">Choose…</option>
+                  <option value="Under 30 minutes" data-i18n="q3.t1">Under 30 minutes</option>
+                  <option value="Half an hour to two hours" data-i18n="q3.t2">Half an hour to two hours</option>
+                  <option value="Half a day" data-i18n="q3.t3">Half a day</option>
+                  <option value="One or more days" data-i18n="q3.t4">One or more days</option>
+                  <option value="I do not know" data-i18n="q3.dk">I do not know</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label data-i18n="q3.pain">What goes wrong now?</label>
+              <div class="chips" role="group" aria-labelledby="pt3">
+                <label class="chip"><input type="checkbox" name="What goes wrong" value="It takes too much time"><span data-i18n="q3.p1">It takes too much time</span></label>
+                <label class="chip"><input type="checkbox" name="What goes wrong" value="Mistakes slip through"><span data-i18n="q3.p2">Mistakes slip through</span></label>
+                <label class="chip"><input type="checkbox" name="What goes wrong" value="It is always late"><span data-i18n="q3.p3">It is always late</span></label>
+                <label class="chip"><input type="checkbox" name="What goes wrong" value="We cannot find things back"><span data-i18n="q3.p4">We cannot find things back</span></label>
+                <label class="chip"><input type="checkbox" name="What goes wrong" value="People wait on each other"><span data-i18n="q3.p5">People wait on each other</span></label>
+                <label class="chip"><input type="checkbox" name="What goes wrong" value="It only works in one person's head"><span data-i18n="q3.p6">It only works in one person&rsquo;s head</span></label>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label data-i18n="q3.may">What may the solution do?</label>
+              <div class="chips chips-one" role="radiogroup" aria-labelledby="pt3">
+                <label class="chip"><input type="radio" name="What it may do" value="Only show or report"><span data-i18n="q3.m1">Only show or report</span></label>
+                <label class="chip"><input type="radio" name="What it may do" value="Also act, such as sending or booking"><span data-i18n="q3.m2">Also act: send, book, create</span></label>
+                <label class="chip"><input type="radio" name="What it may do" value="Not sure yet"><span data-i18n="q3.m3">Not sure yet</span></label>
+              </div>
+            </div>
+          </section>
+
+          <!-- ══ 4 · DATA ══ -->
+          <section class="wz-panel" data-panel="4" aria-labelledby="pt4" hidden>
+            <h2 class="wz-t" id="pt4" data-i18n="q4.h">Data</h2>
+            <p class="wz-d" data-i18n="q4.d">&ldquo;I do not know&rdquo; is a good answer too. Do not send us any confidential files through this form.</p>
+
+            <div class="fg">
+              <label data-i18n="q4.where">Where is the information now?</label>
+              <div class="chips" role="group" aria-labelledby="pt4">
+                <label class="chip"><input type="checkbox" name="Where the data lives" value="Excel or SharePoint"><span data-i18n="q4.w1">Excel or SharePoint</span></label>
+                <label class="chip"><input type="checkbox" name="Where the data lives" value="Email"><span data-i18n="q4.w2">Email</span></label>
+                <label class="chip"><input type="checkbox" name="Where the data lives" value="WhatsApp"><span data-i18n="q4.w3">WhatsApp</span></label>
+                <label class="chip"><input type="checkbox" name="Where the data lives" value="Accounting package"><span data-i18n="q4.w4">Accounting package</span></label>
+                <label class="chip"><input type="checkbox" name="Where the data lives" value="PDFs or scans"><span data-i18n="q4.w5">PDFs or scans</span></label>
+                <label class="chip"><input type="checkbox" name="Where the data lives" value="On paper"><span data-i18n="q4.w6">On paper</span></label>
+                <label class="chip"><input type="checkbox" name="Where the data lives" value="A database or existing system"><span data-i18n="q4.w7">A database or existing system</span></label>
+                <label class="chip"><input type="checkbox" name="Where the data lives" value="I do not know"><span data-i18n="q3.dk">I do not know</span></label>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label for="qSource" data-i18n="q4.src">Do you know which file, report or screen? <i data-i18n="q.opt">(optional)</i></label>
+              <input id="qSource" name="Which file or system" type="text" maxlength="140" placeholder="e.g. the monthly export from the bank portal" data-i18n-ph="q4.src.ph">
+            </div>
+
+            <div class="fg">
+              <label data-i18n="q4.sens">Is there sensitive information in it?</label>
+              <div class="chips" role="group" aria-labelledby="pt4">
+                <label class="chip"><input type="checkbox" name="Sensitive information" value="No"><span data-i18n="q4.s0">No</span></label>
+                <label class="chip"><input type="checkbox" name="Sensitive information" value="Personal data"><span data-i18n="q4.s1">Personal data</span></label>
+                <label class="chip"><input type="checkbox" name="Sensitive information" value="Salary or HR data"><span data-i18n="q4.s2">Salary or HR data</span></label>
+                <label class="chip"><input type="checkbox" name="Sensitive information" value="Financial data"><span data-i18n="q4.s3">Financial data</span></label>
+                <label class="chip"><input type="checkbox" name="Sensitive information" value="Contracts or supplier prices"><span data-i18n="q4.s4">Contracts or supplier prices</span></label>
+                <label class="chip"><input type="checkbox" name="Sensitive information" value="I do not know"><span data-i18n="q3.dk">I do not know</span></label>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label for="qHost" data-i18n="q4.host">Where should it run?</label>
+              <select id="qHost" name="Where it should run">
+                <option value="" data-i18n="q3.pick">Choose…</option>
+                <option value="On our own systems" data-i18n="q4.h1">On our own systems</option>
+                <option value="In the cloud is fine" data-i18n="q4.h2">In the cloud is fine</option>
+                <option value="Nothing may leave the country" data-i18n="q4.h3">Nothing may leave the country</option>
+                <option value="I do not know" data-i18n="q3.dk">I do not know</option>
+              </select>
+            </div>
+          </section>
+
+          <!-- ══ 5 · USERS AND VALUE ══ -->
+          <section class="wz-panel" data-panel="5" aria-labelledby="pt5" hidden>
+            <h2 class="wz-t" id="pt5" data-i18n="q5.h">Users and value</h2>
+            <p class="wz-d" data-i18n="q5.d">This helps us judge what is worth building first.</p>
+
+            <div class="fg fg-row">
+              <div class="fg-col">
+                <label for="qTeam" data-i18n="q5.team">Which team is it for?</label>
+                <input id="qTeam" name="Team" type="text" maxlength="60" placeholder="e.g. finance, operations" data-i18n-ph="q5.team.ph">
+              </div>
+              <div class="fg-col">
+                <label for="qUsers" data-i18n="q5.users">How many people will use it?</label>
+                <select id="qUsers" name="Number of users">
+                  <option value="" data-i18n="q3.pick">Choose…</option>
+                  <option value="Just me" data-i18n="q5.u1">Just me</option>
+                  <option value="2 to 5" data-i18n="q5.u2">2 to 5</option>
+                  <option value="6 to 20" data-i18n="q5.u3">6 to 20</option>
+                  <option value="More than 20" data-i18n="q5.u4">More than 20</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label data-i18n="q5.val">What should it bring?</label>
+              <div class="chips" role="group" aria-labelledby="pt5">
+                <label class="chip"><input type="checkbox" name="What it should bring" value="Saves time"><span data-i18n="q5.v1">Saves time</span></label>
+                <label class="chip"><input type="checkbox" name="What it should bring" value="Fewer mistakes"><span data-i18n="q5.v2">Fewer mistakes</span></label>
+                <label class="chip"><input type="checkbox" name="What it should bring" value="Lower costs"><span data-i18n="q5.v3">Lower costs</span></label>
+                <label class="chip"><input type="checkbox" name="What it should bring" value="Better overview"><span data-i18n="q5.v4">Better overview</span></label>
+                <label class="chip"><input type="checkbox" name="What it should bring" value="Required by law or audit"><span data-i18n="q5.v5">Required by law or audit</span></label>
+                <label class="chip"><input type="checkbox" name="What it should bring" value="Less dependent on one person"><span data-i18n="q5.v6">Less dependent on one person</span></label>
+              </div>
+            </div>
+
+            <div class="fg">
+              <label for="qConcrete" data-i18n="q5.conc">Can you make that concrete? <i data-i18n="q.opt">(optional)</i></label>
+              <textarea id="qConcrete" name="Concrete value" placeholder="e.g. saves three people about four hours a month" data-i18n-ph="q5.conc.ph"></textarea>
+            </div>
+
+            <div class="fg fg-row">
+              <div class="fg-col">
+                <label for="qWhen" data-i18n="q5.when">When do you need it?</label>
+                <select id="qWhen" name="When it is needed">
+                  <option value="" data-i18n="q3.pick">Choose…</option>
+                  <option value="As soon as possible" data-i18n="q5.w1">As soon as possible</option>
+                  <option value="Within a month" data-i18n="q5.w2">Within a month</option>
+                  <option value="This quarter" data-i18n="q5.w3">This quarter</option>
+                  <option value="No fixed date" data-i18n="q5.w4">No fixed date</option>
+                </select>
+              </div>
+              <div class="fg-col">
+                <label for="qBudget" data-i18n="f.budget">Budget range</label>
+                <select id="qBudget" name="Budget">
+                  <option value="" data-i18n="f.budget.0">Optional</option>
+                  <option value="Under USD 1K" data-i18n="f.budget.1">Under $1,000</option>
+                  <option value="USD 1K-3K" data-i18n="f.budget.2">$1,000 - $3,000</option>
+                  <option value="USD 3K-7K" data-i18n="f.budget.3">$3,000 - $7,000</option>
+                  <option value="USD 7K-15K" data-i18n="f.budget.4">$7,000 - $15,000</option>
+                  <option value="USD 15K+" data-i18n="f.budget.5">$15,000 +</option>
+                  <option value="Not sure yet" data-i18n="f.budget.x">Not sure yet</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <!-- ══ 6 · CHECK AND SEND ══ -->
+          <section class="wz-panel" data-panel="6" aria-labelledby="pt6" hidden>
+            <h2 class="wz-t" id="pt6" data-i18n="q6.h">Check and send</h2>
+            <p class="wz-d" data-i18n="q6.d">Read it over, then send. We come back within one working day.</p>
+
+            <div class="fg fg-row">
+              <div class="fg-col">
+                <label for="qName" data-i18n="f.name">Name</label>
+                <input id="qName" name="Name" type="text" required autocomplete="name" placeholder="Your name" data-i18n-ph="ph.name">
+              </div>
+              <div class="fg-col">
+                <label for="qEmail" data-i18n="f.email">Email</label>
+                <input id="qEmail" name="email" type="email" required autocomplete="email" placeholder="you@company.com">
+              </div>
+            </div>
+            <div class="fg fg-row">
+              <div class="fg-col">
+                <label for="qCompany" data-i18n="q6.co">Company</label>
+                <input id="qCompany" name="Company" type="text" autocomplete="organization" placeholder="Your company" data-i18n-ph="q6.co.ph">
+              </div>
+              <div class="fg-col">
+                <label for="qPhone" data-i18n="q6.tel">Phone or WhatsApp <i data-i18n="q.opt">(optional)</i></label>
+                <input id="qPhone" name="Phone" type="tel" autocomplete="tel" placeholder="+597 …">
+              </div>
+            </div>
+
+            <div class="wz-sum" id="wzSum" aria-live="polite">
+              <h3 class="wz-sum-h" data-i18n="q6.sum">Your request</h3>
+              <dl id="wzSumList"></dl>
+            </div>
+
+            <button class="btn btn-primary" id="rqBtn" type="submit" style="width:100%;justify-content:center">
+              <span data-i18n="q6.send">Send my request</span>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <div class="form-msg" id="rqErr" data-i18n="f.err">That did not go through. Please message us on WhatsApp or email hello@intellectcore.net.</div>
+          </section>
+
+          <!-- step navigation -->
+          <div class="wz-nav" id="wzNav">
+            <button type="button" class="btn btn-ghost" id="wzBack" data-i18n="rq.back" hidden>Back</button>
+            <span class="wz-count mono" id="wzCount">1 / 6</span>
+            <button type="button" class="btn btn-primary" id="wzNext" data-i18n="rq.next">Next</button>
+          </div>
+        </form>
+
+        <!-- ══ DONE ══ -->
+        <div class="wz-done" id="wzDone" hidden>
+          <span class="wz-done-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <h2 class="wz-t" data-i18n="rq.done.h">Your request is with us.</h2>
+          <p class="wz-d" data-i18n="rq.done.p">We read every request ourselves and come back within one working day. Here is the summary of what you sent, so you have it in writing.</p>
+          <div class="wz-sum" id="wzSumDone"><dl id="wzSumDoneList"></dl></div>
+          <div class="wz-done-row">
+            <button type="button" class="btn btn-ghost" id="wzCopy" data-i18n="rq.copy">Copy summary</button>
+            <button type="button" class="btn btn-ghost" id="wzPrint" data-i18n="rq.print">Save as PDF</button>
+            <a class="btn btn-ghost" id="wzMail" href="#" data-i18n="rq.mailme">Email it to myself</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="wz-foot" data-i18n="rq.foot">Would you rather just talk? <a href="book-a-free-call.html">Book a free call</a> or message us on <a href="https://wa.me/5978174543" target="_blank" rel="noopener">WhatsApp</a>.</p>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot">
+      <div class="foot-brand">
+        <a class="brand" href="/">
+          <svg class="glyph" viewBox="0 0 100 100" aria-hidden="true">
+        <rect width="100" height="100" rx="26" fill="#1b4dd8"/>
+        <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+          <path fill="none" d="M50 50V23 M50 50 26 66 M50 50 74 66"/>
+          <circle cx="50" cy="23" r="7.5" stroke="none"/>
+          <circle cx="26" cy="66" r="7.5" stroke="none"/>
+          <circle cx="74" cy="66" r="7.5" stroke="none"/>
+          <circle cx="50" cy="50" r="11" stroke="none"/>
+        </g>
+      </svg>
+          <span><b>Intellect</b> <span class="light">Core</span></span>
+        </a>
+        <p class="foot-about" data-i18n="ft.about">Custom software and automation for the work that is still done by hand. Built in Paramaribo, running worldwide.</p>
+      </div>
+      <div>
+        <h2 class="foot-h" data-i18n="ft.nav">Navigation</h2>
+        <ul>
+          <li><a href="/" data-i18n="nav.home">Home</a></li>
+          <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+          <li><a href="insights.html" data-i18n="nav.insights">Insights</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About us</a></li>
+          <li><a href="request.html" class="current" data-i18n="nav.request">Start a request</a></li>
+          <li><a href="book-a-free-call.html" data-i18n="nav.book">Book a free call</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-h" data-i18n="ft.touch">Contact</h2>
+        <ul>
+          <li><a href="https://wa.me/5978174543" target="_blank" rel="noopener">WhatsApp +597 817 4543</a></li>
+          <li><a href="mailto:hello@intellectcore.net">hello@intellectcore.net</a></li>
+          <li><a href="privacybeleid.html" data-i18n="ft.privacy">Privacy policy</a></li>
+          <li><a href="algemene-voorwaarden.html" data-i18n="ft.terms">Terms &amp; conditions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span data-i18n="ft.rights">© 2026 Intellect Core. All rights reserved.</span>
+      <span data-i18n="ft.where">Paramaribo, Suriname</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" id="waFab" href="https://wa.me/5978174543?text=Hi%20Intellect%20Core%2C%20I%27d%20like%20to%20talk%20about%20a%20project" target="_blank" rel="noopener">
+  <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.39a9.86 9.86 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.03-.2-.31a8.2 8.2 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.24-8.24 8.24zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.17-.47-.29z"/></svg>
+  <span data-i18n="fab">WhatsApp us</span>
+</a>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>

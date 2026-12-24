@@ -577,7 +577,109 @@ var CONFIG = {
     "ft.nav":"Navigatie","ft.touch":"Contact",
     "ft.privacy":"Privacybeleid","ft.terms":"Algemene voorwaarden",
     "ft.rights":"© 2026 Intellect Core. Alle rechten voorbehouden.",
-    "ft.where":"Paramaribo, Suriname"
+    "ft.where":"Paramaribo, Suriname",
+
+    /* ── aanvraagflow ─────────────────────────────────────────── */
+    "nav.request":"Aanvraag starten",
+    "rq.label":"Aanvraag starten",
+    "rq.h1":"Vertel ons wat u nodig heeft.",
+    "rq.p":"Zes korte stappen, ongeveer vijf minuten. U hoeft de oplossing nog niet te weten. Aan het eind krijgt u een samenvatting van uw eigen aanvraag, en wij reageren binnen \u00e9\u00e9n werkdag.",
+    "rq.s1":"Uw vraag","rq.s2":"Oplossing","rq.s3":"Details",
+    "rq.s4":"Gegevens","rq.s5":"Waarde","rq.s6":"Controleren",
+    "rq.back":"Terug","rq.next":"Volgende",
+    "rq.done.h":"Uw aanvraag staat bij ons.",
+    "rq.done.p":"Wij lezen elke aanvraag zelf en reageren binnen \u00e9\u00e9n werkdag. Hieronder staat de samenvatting van wat u heeft verstuurd, zodat u het zwart op wit heeft.",
+    "rq.copy":"Samenvatting kopi\u00ebren","rq.print":"Opslaan als pdf","rq.mailme":"Mail het naar mezelf",
+    "rq.foot":"Liever gewoon even bellen? <a href=\"book-a-free-call.html\">Plan een gesprek</a> of stuur een bericht via <a href=\"https://wa.me/5978174543\" target=\"_blank\" rel=\"noopener\">WhatsApp</a>.",
+    "q.opt":"(optioneel)",
+
+    "q1.h":"Uw vraag",
+    "q1.d":"In uw eigen woorden. U hoeft de oplossing nog niet te weten.",
+    "q1.name":"Geef uw aanvraag een korte naam",
+    "q1.name.ph":"bijv. bankafschriften maandelijks in de boekhouding",
+    "q1.need":"Wat wilt u oplossen of makkelijker maken?",
+    "q1.need.ph":"Beschrijf de situatie en wat er nu ontbreekt.",
+    "q1.a1":"Elke maand kost het ons veel tijd om&nbsp;\u2026",
+    "q1.a2":"Wij typen dezelfde gegevens over in&nbsp;\u2026",
+    "q1.a3":"Wij kunnen de cijfers over \u2026 niet vertrouwen",
+    "q1.a4":"Mensen blijven mij vragen naar&nbsp;\u2026",
+    "q1.now":"Hoe doet u dit nu?",
+    "q1.n1":"In Excel","q1.n2":"Met de hand op papier","q1.n3":"Via e-mail of WhatsApp",
+    "q1.n4":"In een bestaand systeem","q1.n5":"Iemand doet dit fulltime","q1.n6":"Nog helemaal niet",
+
+    "q2.h":"Soort oplossing",
+    "q2.d":"Kies wat er het dichtst bij komt. Past iets anders beter, dan zeggen wij dat eerlijk.",
+    "q2.goal":"Wat wilt u kunnen?",
+    "q2.g1":"Cijfers en trends volgen",
+    "q2.g2":"Vragen stellen in mijn eigen woorden",
+    "q2.g3":"Documenten sneller verwerken",
+    "q2.g4":"Gegevens invoeren, controleren of goedkeuren",
+    "q2.g5":"Het werk vanzelf laten lopen",
+    "q2.g6":"Iets anders",
+    "q2.kind":"Wat voor oplossing is dat?",
+    "q2.k1.n":"Automatisering","q2.k1.d":"Werk dat vanzelf loopt",
+    "q2.k2.n":"AI-assistent","q2.k2.d":"Antwoorden uit uw eigen documenten",
+    "q2.k3.n":"Documentverwerking","q2.k3.d":"Facturen, afschriften, bonnen",
+    "q2.k4.n":"Dashboard of rapport","q2.k4.d":"Cijfers in \u00e9\u00e9n oogopslag",
+    "q2.k5.n":"Applicatie","q2.k5.d":"Schermen waarin uw team werkt",
+    "q2.k6.n":"Weet ik niet","q2.k6.d":"Kijk mee en adviseer mij",
+
+    "q3.h":"Details",
+    "q3.d":"Een inschatting is genoeg. Deze antwoorden laten zien hoe groot het werk echt is.",
+    "q3.pick":"Kies\u2026","q3.dk":"Weet ik niet",
+    "q3.freq":"Hoe vaak gebeurt dit?",
+    "q3.f1":"Meerdere keren per dag","q3.f2":"Dagelijks","q3.f3":"Wekelijks",
+    "q3.f4":"Maandelijks","q3.f5":"Een paar keer per jaar",
+    "q3.time":"Hoeveel tijd kost het per keer?",
+    "q3.t1":"Minder dan 30 minuten","q3.t2":"Een half uur tot twee uur",
+    "q3.t3":"Een halve dag","q3.t4":"Een of meer dagen",
+    "q3.pain":"Wat gaat er nu mis?",
+    "q3.p1":"Het kost te veel tijd","q3.p2":"Er glippen fouten doorheen",
+    "q3.p3":"Het is altijd te laat","q3.p4":"Wij kunnen dingen niet terugvinden",
+    "q3.p5":"Mensen wachten op elkaar","q3.p6":"Het zit alleen in het hoofd van \u00e9\u00e9n persoon",
+    "q3.may":"Wat mag de oplossing doen?",
+    "q3.m1":"Alleen tonen of melden","q3.m2":"Ook handelen: versturen, boeken, aanmaken",
+    "q3.m3":"Weet ik nog niet",
+
+    "q4.h":"Gegevens",
+    "q4.d":"\u201cWeet ik niet\u201d is ook een goed antwoord. Stuur ons via dit formulier geen vertrouwelijke bestanden.",
+    "q4.where":"Waar staat de informatie nu?",
+    "q4.w1":"Excel of SharePoint","q4.w2":"E-mail","q4.w3":"WhatsApp",
+    "q4.w4":"Boekhoudpakket","q4.w5":"Pdf\u2019s of scans","q4.w6":"Op papier",
+    "q4.w7":"Een database of bestaand systeem",
+    "q4.src":"Weet u welk bestand, rapport of scherm? <i data-i18n=\"q.opt\">(optioneel)</i>",
+    "q4.src.ph":"bijv. de maandexport uit het bankportaal",
+    "q4.sens":"Zit er gevoelige informatie in?",
+    "q4.s0":"Nee","q4.s1":"Persoonsgegevens","q4.s2":"Salaris- of HR-gegevens",
+    "q4.s3":"Financi\u00eble gegevens","q4.s4":"Contracten of leveranciersprijzen",
+    "q4.host":"Waar moet het draaien?",
+    "q4.h1":"Op onze eigen systemen","q4.h2":"In de cloud is prima",
+    "q4.h3":"Niets mag het land uit",
+
+    "q5.h":"Gebruik en waarde",
+    "q5.d":"Dit helpt ons bepalen wat het eerst gebouwd moet worden.",
+    "q5.team":"Voor welk team is het?",
+    "q5.team.ph":"bijv. financi\u00ebn, operatie",
+    "q5.users":"Hoeveel mensen gaan het gebruiken?",
+    "q5.u1":"Alleen ik","q5.u2":"2 tot 5","q5.u3":"6 tot 20","q5.u4":"Meer dan 20",
+    "q5.val":"Wat moet het opleveren?",
+    "q5.v1":"Tijd besparen","q5.v2":"Minder fouten","q5.v3":"Lagere kosten",
+    "q5.v4":"Beter overzicht","q5.v5":"Verplicht voor wet of audit",
+    "q5.v6":"Minder afhankelijk van \u00e9\u00e9n persoon",
+    "q5.conc":"Kunt u dat concreet maken? <i data-i18n=\"q.opt\">(optioneel)</i>",
+    "q5.conc.ph":"bijv. bespaart drie mensen ongeveer vier uur per maand",
+    "q5.when":"Wanneer heeft u het nodig?",
+    "q5.w1":"Zo snel mogelijk","q5.w2":"Binnen een maand",
+    "q5.w3":"Dit kwartaal","q5.w4":"Geen vaste datum",
+
+    "q6.h":"Controleren en versturen",
+    "q6.d":"Lees het na en verstuur. Wij reageren binnen \u00e9\u00e9n werkdag.",
+    "q6.co":"Bedrijf","q6.co.ph":"Uw bedrijf",
+    "q6.tel":"Telefoon of WhatsApp <i data-i18n=\"q.opt\">(optioneel)</i>",
+    "q6.sum":"Uw aanvraag",
+    "q6.send":"Verstuur mijn aanvraag",
+    "c.alt":"Liever eerst uitschrijven? Beschrijf uw aanvraag in zes korte stappen.",
+    "ct.alt":"Nog niet zeker wat u nodig heeft? Doorloop een aanvraag in zes korte stappen."
   };
   var EN={},ENP={};
   var segs=[].slice.call(document.querySelectorAll(".langseg button"));
@@ -607,4 +709,254 @@ var CONFIG = {
   segs.forEach(function(b){
     b.addEventListener("click",function(){apply(b.getAttribute("data-lang"))});
   });
+})();
+
+/* ── REQUEST WIZARD ──────────────────────────────────────────────
+   Six panels, one at a time. Nothing leaves the browser until the
+   visitor has read their own summary back on the last step.
+   The question labels are read from the DOM, so the summary follows
+   whichever language the page is in.
+   ──────────────────────────────────────────────────────────────── */
+(function(){
+  var form=document.getElementById("reqForm");
+  if(!form)return;
+
+  var panels=[].slice.call(form.querySelectorAll(".wz-panel")),
+      rail=[].slice.call(document.querySelectorAll("#wzSteps li")),
+      back=document.getElementById("wzBack"),
+      next=document.getElementById("wzNext"),
+      count=document.getElementById("wzCount"),
+      nav=document.getElementById("wzNav"),
+      card=document.getElementById("wzCard"),
+      done=document.getElementById("wzDone"),
+      err=document.getElementById("rqErr"),
+      btn=document.getElementById("rqBtn"),
+      LAST=panels.length,
+      cur=1;
+
+  function isNL(){return document.documentElement.getAttribute("data-lang")==="nl"}
+  function t(en,nl){return isNL()?nl:en}
+
+  /* one shared validation message, parked above the step buttons */
+  var bad=document.createElement("p");
+  bad.className="wz-bad";bad.setAttribute("role","alert");
+  nav.parentNode.insertBefore(bad,nav);
+
+  /* ── reading the answers back out of the form ─────────────────── */
+
+  function groupLabel(g){
+    var l=g.querySelector(":scope > label");
+    if(!l)return null;
+    var c=l.cloneNode(true),i=c.querySelector("i");
+    if(i)i.parentNode.removeChild(i);
+    return (c.textContent||"").replace(/\s+/g," ").replace(/[:?]\s*$/,"").trim();
+  }
+
+  function groupValue(g){
+    var picked=[].slice.call(g.querySelectorAll("input[type=checkbox]:checked,input[type=radio]:checked"));
+    if(picked.length){
+      return picked.map(function(inp){
+        var lab=inp.closest("label"),
+            nm=lab&&lab.querySelector(".pick-name");
+        return ((nm||lab).textContent||"").replace(/\s+/g," ").trim();
+      }).join(", ");
+    }
+    var f=g.querySelector("input[type=text],input[type=email],input[type=tel],textarea,select");
+    if(!f)return "";
+    if(f.tagName==="SELECT")return f.selectedIndex>0?(f.options[f.selectedIndex].textContent||"").trim():"";
+    return (f.value||"").trim();
+  }
+
+  function collect(){
+    var out=[];
+    panels.forEach(function(p){
+      [].slice.call(p.querySelectorAll(".fg,.fg-col")).forEach(function(g){
+        var k=groupLabel(g);if(!k)return;
+        var v=groupValue(g);if(!v)return;
+        out.push([k,v]);
+      });
+    });
+    return out;
+  }
+
+  function fillList(dl,rows){
+    dl.textContent="";
+    if(!rows.length){
+      var d=document.createElement("dd");
+      d.className="empty";d.textContent=t("Nothing filled in yet.","Nog niets ingevuld.");
+      dl.appendChild(d);return;
+    }
+    rows.forEach(function(r){
+      var dt=document.createElement("dt"),dd=document.createElement("dd");
+      dt.textContent=r[0];dd.textContent=r[1];
+      dl.appendChild(dt);dl.appendChild(dd);
+    });
+  }
+
+  function asText(rows){
+    return rows.map(function(r){return r[0]+": "+r[1]}).join("\n");
+  }
+
+  /* ── steps ────────────────────────────────────────────────────── */
+
+  function show(n){
+    cur=Math.max(1,Math.min(LAST,n));
+    panels.forEach(function(p,i){p.hidden=(i+1)!==cur});
+    rail.forEach(function(li,i){
+      li.classList.toggle("is-now",(i+1)===cur);
+      li.classList.toggle("is-done",(i+1)<cur);
+      if((i+1)===cur)li.setAttribute("aria-current","step");else li.removeAttribute("aria-current");
+    });
+    back.hidden=cur===1;
+    next.hidden=cur===LAST;
+    count.textContent=cur+" / "+LAST;
+    bad.classList.remove("show");
+    if(cur===LAST)fillList(document.getElementById("wzSumList"),collect());
+    var h=document.querySelector(".wz-steps");
+    if(h&&window.scrollY>h.getBoundingClientRect().top+window.scrollY)
+      h.scrollIntoView({block:"start"});
+    var first=panels[cur-1].querySelector("input:not([type=hidden]),textarea,select");
+    if(first&&cur>1)first.focus({preventScroll:true});
+  }
+
+  function validate(){
+    var p=panels[cur-1],ok=true,firstBad=null;
+    [].slice.call(p.querySelectorAll(".fg,.fg-col")).forEach(function(g){
+      g.classList.remove("is-bad");
+      var req=g.querySelector("[required]");
+      if(!req)return;
+      var filled;
+      if(req.type==="radio"||req.type==="checkbox")
+        filled=!!g.querySelector("input[name='"+req.name+"']:checked");
+      else
+        filled=(req.value||"").trim().length>0&&req.checkValidity();
+      if(!filled){ok=false;g.classList.add("is-bad");if(!firstBad)firstBad=g}
+    });
+    if(!ok){
+      bad.textContent=t("Please fill in the highlighted fields to continue.",
+                        "Vul de gemarkeerde velden in om verder te gaan.");
+      bad.classList.add("show");
+      if(firstBad){
+        var f=firstBad.querySelector("input:not([type=hidden]),textarea,select");
+        if(f)f.focus({preventScroll:true});
+        firstBad.scrollIntoView({block:"center"});
+      }
+    }
+    return ok;
+  }
+
+  next.addEventListener("click",function(){if(validate())show(cur+1)});
+  back.addEventListener("click",function(){show(cur-1)});
+  rail.forEach(function(li,i){
+    li.addEventListener("click",function(){if(i+1<cur)show(i+1)});
+  });
+
+  /* clear the red as soon as the visitor starts fixing it */
+  form.addEventListener("input",function(e){
+    var g=e.target.closest(".fg,.fg-col");
+    if(g&&g.classList.contains("is-bad")){g.classList.remove("is-bad");bad.classList.remove("show")}
+  });
+  form.addEventListener("change",function(e){
+    var g=e.target.closest(".fg,.fg-col");
+    if(g&&g.classList.contains("is-bad")){g.classList.remove("is-bad");bad.classList.remove("show")}
+  });
+
+  /* suggestion chips drop a sentence opener into the textarea */
+  [].slice.call(form.querySelectorAll(".chip-add")).forEach(function(b){
+    b.addEventListener("click",function(){
+      var ta=b.closest(".fg").querySelector("textarea");
+      if(!ta)return;
+      var v=ta.value.replace(/\s+$/,"");
+      var add=(isNL()&&b.getAttribute("data-add-nl"))||b.getAttribute("data-add");
+      ta.value=(v?v+"\n":"")+add;
+      ta.focus();
+      ta.setSelectionRange(ta.value.length,ta.value.length);
+    });
+  });
+
+  /* ── draft, so a reload does not throw the work away ───────────── */
+  var KEY="ic-req-draft";
+  function saveDraft(){
+    try{
+      var d={};
+      [].slice.call(form.elements).forEach(function(f){
+        if(!f.name||f.type==="hidden"||f.name==="botcheck")return;
+        if(f.type==="checkbox"||f.type==="radio"){if(f.checked)(d[f.name]=d[f.name]||[]).push(f.value)}
+        else if(f.value)d[f.name]=f.value;
+      });
+      localStorage.setItem(KEY,JSON.stringify(d));
+    }catch(e){}
+  }
+  function loadDraft(){
+    var d=null;
+    try{d=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
+    if(!d)return;
+    [].slice.call(form.elements).forEach(function(f){
+      if(!f.name||f.type==="hidden")return;
+      var v=d[f.name];if(v===undefined)return;
+      if(f.type==="checkbox"||f.type==="radio")f.checked=[].concat(v).indexOf(f.value)>-1;
+      else if(typeof v==="string")f.value=v;
+    });
+  }
+  loadDraft();
+  form.addEventListener("input",saveDraft);
+  form.addEventListener("change",saveDraft);
+
+  /* on the last step the summary follows what is being typed */
+  function refresh(){if(cur===LAST)fillList(document.getElementById("wzSumList"),collect())}
+  form.addEventListener("input",refresh);
+  form.addEventListener("change",refresh);
+
+  /* ── sending ──────────────────────────────────────────────────── */
+  var key=(CONFIG.web3formsKey||"").trim();
+  var usable=key.length>=10&&!/REPLACE|YOUR_/i.test(key);
+  if(usable)document.getElementById("rqKey").value=key;
+
+  function finish(rows){
+    form.hidden=true;done.hidden=false;
+    fillList(document.getElementById("wzSumDoneList"),rows);
+    var text=asText(rows);
+    document.getElementById("wzMail").href=
+      "mailto:?subject="+encodeURIComponent(t("My request to Intellect Core","Mijn aanvraag bij Intellect Core"))
+      +"&body="+encodeURIComponent(text.slice(0,1800));
+    document.getElementById("wzCopy").addEventListener("click",function(){
+      var b=this,prev=b.textContent;
+      function flash(){b.textContent=t("Copied","Gekopieerd");setTimeout(function(){b.textContent=prev},1600)}
+      if(navigator.clipboard&&navigator.clipboard.writeText)
+        navigator.clipboard.writeText(text).then(flash,function(){});
+      else flash();
+    });
+    document.getElementById("wzPrint").addEventListener("click",function(){window.print()});
+    try{localStorage.removeItem(KEY)}catch(e){}
+    card.scrollIntoView({block:"start"});
+  }
+
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(!validate())return;
+    var rows=collect(),
+        title=(document.getElementById("qTitle").value||"").trim(),
+        email=(document.getElementById("qEmail").value||"").trim();
+
+    document.getElementById("rqMessage").value=asText(rows);
+    document.getElementById("rqSubject").value="New request: "+(title||"intellectcore.net");
+    document.getElementById("rqReply").value=email;
+
+    /* No key configured: still show the summary, and let them send it
+       themselves rather than losing five minutes of work. */
+    if(!usable){finish(rows);return}
+
+    err.classList.remove("show");
+    var lbl=btn.querySelector("[data-i18n]"),prev=lbl.textContent;
+    btn.disabled=true;lbl.textContent=t("Sending…","Versturen…");
+    fetch(form.action,{method:"POST",headers:{Accept:"application/json"},body:new FormData(form)})
+      .then(function(r){return r.json().then(function(d){return r.ok&&d.success})})
+      .then(function(good){
+        btn.disabled=false;lbl.textContent=prev;
+        if(good)finish(rows);else err.classList.add("show");
+      })
+      .catch(function(){btn.disabled=false;lbl.textContent=prev;err.classList.add("show")});
+  });
+
+  show(1);
 })();
