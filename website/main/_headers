@@ -1,13 +1,17 @@
 # Security headers for intellectcore.net (Cloudflare Workers static assets).
 # Verify after deploy at https://securityheaders.com/?q=intellectcore.net
 #
-# Note on 'unsafe-inline': the site ships its CSS and JS inline in one file,
-# which is what makes it load in ~350ms. Nonces are not available for static
-# assets, so 'unsafe-inline' stays until the CSS/JS are split into files.
+# Note on 'unsafe-inline': the two legal pages carry their own <style> block
+# and four pages carry a small inline <script>. Nonces are not available for
+# static assets, so 'unsafe-inline' stays until those move into files.
 # Everything else below is still enforced.
+#
+# cloudflareinsights.com is Cloudflare Web Analytics: the beacon is served
+# from static.cloudflareinsights.com and reports to cloudflareinsights.com.
+# Without both, the script is blocked and no visitor figures come in.
 
 /*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://api.web3forms.com https://cloudflareinsights.com; form-action 'self' https://api.web3forms.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
