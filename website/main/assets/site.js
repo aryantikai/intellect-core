@@ -474,7 +474,7 @@ var CONFIG = {
     "ins.t3.tag":"Foto naar data","ins.t3.h":"Core Scan",
     "ins.t3.p":"Maak een foto van een bon, formulier of notitie. U krijgt gestructureerde data terug, klaar om te kopiëren of in Excel te openen.",
     "ins.t3.cta":"Scan uw eigen foto →",
-    "ins.note":"Core Parse en Core Insight draaien op illustratieve data. Core Scan leest de foto die u uploadt met Google Gemini, en wij bewaren die niet.",
+    "ins.note":"Core Parse en Core Insight draaien op illustratieve data. Core Scan leest de foto die u uploadt met een externe AI-dienst, en wij bewaren die niet.",
 
     "prj.recent":"Recente projecten",
     "prj.d1.sec":"Financiën","prj.d1.n":"Multi-valuta afschriftverwerking",

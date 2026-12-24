@@ -30,7 +30,7 @@ const NL = {
   pick: "Kies een foto",
   snap: "Maak een foto",
   formats: "Eén gratis scan, zonder account. Voor de download vragen wij uw naam en contactgegevens.",
-  privacy: "Uw foto gaat naar Google Gemini om gelezen te worden, en Google kan de foto gebruiken om zijn diensten te verbeteren. Wij bewaren hem niet. Upload geen identiteitsbewijzen, medische gegevens of andere vertrouwelijke documenten.",
+  privacy: "Uw foto wordt gelezen door een externe AI-dienst. Wij bewaren hem niet.",
   policy: "Privacybeleid",
   busy: "Uw foto wordt gelezen. Dit duurt meestal een paar seconden.",
   check: "Controleer het resultaat met uw foto. U kunt elke waarde aanpassen voordat u downloadt.",
