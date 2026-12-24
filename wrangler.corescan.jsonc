@@ -1,0 +1,30 @@
+{
+  // Worker for Core Scan: corescan.intellectcore.net
+  // Serves the page (website/corescan/public) and POST /api/scan, which reads
+  // a photo with Gemini and returns structured data. Photos are never stored.
+  // Secret: npx wrangler secret put GEMINI_API_KEY -c wrangler.corescan.jsonc
+  // Deploy: npx wrangler deploy -c wrangler.corescan.jsonc
+  "name": "core-scan",
+  "main": "./website/corescan/src/index.js",
+  "compatibility_date": "2026-08-19",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./website/corescan/public",
+    "run_worker_first": ["/api/*"]
+  },
+  // Counts scans per day, so a public page cannot run up the AI bill.
+  "durable_objects": { "bindings": [{ "name": "QUOTA", "class_name": "Quota" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Quota"] }],
+  "vars": {
+    "GEMINI_MODEL": "gemini-3.5-flash-lite",
+    "SCANS_PER_VISITOR": 10,
+    "SCANS_PER_DAY": 200
+  },
+  // Wrangler creates the DNS record and certificate on deploy.
+  "routes": [
+    { "pattern": "corescan.intellectcore.net", "custom_domain": true }
+  ],
+  // Only errors are logged by the code, never document contents.
+  "observability": { "enabled": true }
+}

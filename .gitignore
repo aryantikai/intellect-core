@@ -8,11 +8,13 @@
 !/wrangler.jsonc
 !/wrangler.coreparse.jsonc
 !/wrangler.coreinsight.jsonc
+!/wrangler.corescan.jsonc
 !/website/
 /website/*
 !/website/main/
 !/website/coreparse/
 !/website/coreinsight/
+!/website/corescan/
 
 # wrangler files
 .wrangler

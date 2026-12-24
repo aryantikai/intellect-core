@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Core Scan · Photo to structured data · Intellect Core</title>
+<meta name="description" content="Take a photo of a receipt, form, letter or note. Core Scan reads it and gives you structured data to copy or open in Excel." />
+<meta name="theme-color" content="#eef4fd" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Core Scan · Photo to structured data" />
+<meta property="og:description" content="Take a photo of a document and get structured data back." />
+<meta property="og:image" content="https://intellectcore.net/og.png" />
+<meta property="og:url" content="https://corescan.intellectcore.net/" />
+<link rel="canonical" href="https://corescan.intellectcore.net/" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/plus-jakarta-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/style.css" />
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="https://intellectcore.net/"><img src="/favicon.svg" alt="" width="30" height="30" /><span>Intellect <em>Core</em></span></a>
+  <div class="lang" role="group" aria-label="Language / Taal">
+    <button type="button" data-lang="en">EN</button><button type="button" data-lang="nl">NL</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="start">
+    <h1>Core Scan</h1>
+    <p class="lead" data-t="lead">Take a photo of a receipt, form, letter or note. You get the contents back as structured data.</p>
+
+    <div class="drop" id="drop">
+      <p class="drop-title" data-t="drop">Drop a photo here, or paste one</p>
+      <div class="row">
+        <button type="button" class="btn primary" id="pick" data-t="pick">Choose a photo</button>
+        <button type="button" class="btn" id="snap" data-t="snap">Take a photo</button>
+      </div>
+      <p class="small" data-t="formats">One photo at a time: JPG, PNG or WebP.</p>
+      <input type="file" id="file" accept="image/*" hidden />
+      <input type="file" id="camera" accept="image/*" capture="environment" hidden />
+    </div>
+    <p class="small privacy"><span data-t="privacy">Your photo is sent to Google Gemini to be read, and Google may use it to improve its services. We do not store it. Do not upload IDs, medical records or other confidential documents.</span>
+      <a href="https://intellectcore.net/privacybeleid.html" data-t="policy">Privacy policy</a></p>
+  </section>
+
+  <p class="error" id="error" role="alert" hidden></p>
+
+  <section id="work" hidden>
+    <figure><img id="photo" alt="" /></figure>
+    <div class="out">
+      <p id="busy" role="status"><span class="spin" aria-hidden="true"></span><span data-t="busy">Reading your photo. This usually takes a few seconds.</span></p>
+      <div id="result" hidden>
+        <p class="type" id="type"></p>
+        <h2 id="title" tabindex="-1"></h2>
+        <p id="summary"></p>
+        <p class="small" data-t="check">Check the result against your photo. You can correct every value before you copy or download it.</p>
+        <div class="row">
+          <button type="button" class="btn primary" id="copy" data-t="copy">Copy</button>
+          <button type="button" class="btn" id="csv" data-t="csv">Download for Excel (CSV)</button>
+          <button type="button" class="btn" id="json" data-t="json">Download JSON</button>
+        </div>
+        <div id="fields"></div>
+        <div id="tables"></div>
+        <details id="raw"><summary data-t="raw">Full text</summary><pre id="text"></pre></details>
+      </div>
+      <button type="button" class="btn" id="again" data-t="again">Scan another photo</button>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div>
+      <h2 data-t="cta.h">Want this running in your own process?</h2>
+      <p data-t="cta.p">We connect it to your bookkeeping, spreadsheet or Telegram, in your own environment.</p>
+    </div>
+    <a class="btn primary" href="https://intellectcore.net/book-a-free-call.html" data-t="cta.b">Book a free call</a>
+  </section>
+</main>
+</body>
+</html>
