@@ -590,7 +590,7 @@ var CONFIG = {
     "rq.done.h":"Uw aanvraag staat bij ons.",
     "rq.done.p":"Wij lezen elke aanvraag zelf en reageren binnen \u00e9\u00e9n werkdag. Hieronder staat de samenvatting van wat u heeft verstuurd, zodat u het zwart op wit heeft.",
     "rq.copy":"Samenvatting kopi\u00ebren","rq.print":"Opslaan als pdf","rq.mailme":"Mail het naar mezelf",
-    "rq.foot":"Liever gewoon even bellen? <a href=\"book-a-free-call.html\">Plan een gesprek</a> of stuur een bericht via <a href=\"https://wa.me/5978174543\" target=\"_blank\" rel=\"noopener\">WhatsApp</a>.",
+    "rq.foot":"Liever gewoon even bellen? <a href=\"/book-a-free-call\">Plan een gesprek</a> of stuur een bericht via <a href=\"https://wa.me/5978174543\" target=\"_blank\" rel=\"noopener\">WhatsApp</a>.",
     "q.opt":"(optioneel)",
 
     "q1.h":"Uw vraag",
